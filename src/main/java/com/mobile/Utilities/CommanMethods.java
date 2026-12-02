@@ -11,11 +11,11 @@ import org.apache.log4j.Logger;
 import static com.mobile.MobileDriver.AppiumDriverManager.getDriver;
 
 
-public class Comman_Methods {
+public class CommanMethods {
     public static WaitUtils waitUtils;
     public static JavascriptExecutor jscript;
     public static TouchAction touchAction;
-    public Logger logger = Logger.getLogger(Comman_Methods.class);
+    public Logger logger = Logger.getLogger(CommanMethods.class);
     protected static void actionInit() {
     }
 

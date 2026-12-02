@@ -17,7 +17,7 @@ public class IOSDriverManager {
 
     private static AppiumDriverLocalService service;
 
-    public static AppiumDriver CreateIOSDriver() throws MalformedURLException {
+    public static IOSDriver CreateIOSDriver() throws MalformedURLException {
 //        service = new AppiumServiceBuilder().withIPAddress("127.0.0.1").usingPort(4724).withTimeout(Duration.ofSeconds(30)).build();
 //        service.start();
         IOSDeviceConfig iosDeviceConfig = IOSDeviceManager.getInstance();
@@ -70,7 +70,7 @@ public class IOSDriverManager {
         System.out.println("IOS Session = " + iosDriver.getSessionId());
         setDriver(iosDriver);
         System.out.println("iosDriver :"+iosDriver);
-        return iosDriver;
+        return (IOSDriver) iosDriver;
 
     }
 }

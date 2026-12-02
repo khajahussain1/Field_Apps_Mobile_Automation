@@ -18,7 +18,7 @@ import static com.mobile.MobileDriver.AppiumDriverManager.setDriver;
 public class AndroidDriverManager {
     private static AppiumDriverLocalService service;
 
-    public static AppiumDriver createAndroidDriver() throws MalformedURLException {
+    public static AndroidDriver createAndroidDriver() throws MalformedURLException {
 //        service = new AppiumServiceBuilder().withIPAddress("127.0.0.1").usingPort(4723).withTimeout(Duration.ofSeconds(30)).build();
 //        service.start();
         AndroidDeviceConfig deviceConfig = AndroidDeviceManager.getInstance();
@@ -79,6 +79,6 @@ public class AndroidDriverManager {
         setDriver(androidDriver);
         System.out.println("ANDROID Session = " + androidDriver.getSessionId());
         System.out.println("ANDROID driver :"+androidDriver);
-        return androidDriver;
+        return (AndroidDriver) androidDriver;
     }
 }
