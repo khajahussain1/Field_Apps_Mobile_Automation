@@ -1,26 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <extentreports>
     <configuration>
+        <!-- report theme --> <!-- standard, dark -->
         <theme>dark</theme>
-        <encoding>UFT-8</encoding>
+
+        <!-- document encoding -->  <!-- defaults to UTF-8 -->
+        <encoding>UTF-8</encoding>
+
         <enableTimeline>true</enableTimeline>
+
+        <!-- protocol for script and stylesheets -->   <!-- defaults to https -->
         <protocol>https</protocol>
-        <documentTitle>Automation Report</documentTitle>
-        <reportName>Field Apps Test Results</reportName>
+
+        <!-- title of the document -->
+        <documentTitle>Mobile Automation Report</documentTitle>
+
+        <!-- report name - displayed at top-nav -->
+        <reportName>Cucumber Extent Report</reportName>
+
         <testViewChartLocation>bottom</testViewChartLocation>
+
+
+
         <enableOfflineMode>true</enableOfflineMode>
         <enableCategoryView>true</enableCategoryView>
         <enableAuthorView>true</enableAuthorView>
         <enableException>true</enableException>
         <enableTestRunnerLogsView>true</enableTestRunnerLogsView>
-        <!--<encoding>UTF-8</encoding>
-        <protocol>https</protocol>-->
-        <timelineEnabled>true</timelineEnabled>
-        <!--<scripts>
+
+        <!--&lt;!&ndash; global date format override &ndash;&gt;  &lt;!&ndash; defaults to yyyy-MM-dd &ndash;&gt;
+        <dateFormat>yyyy-MM-dd</dateFormat>
+
+        &lt;!&ndash; global time format override &ndash;&gt;   &lt;!&ndash; defaults to HH:mm:ss &ndash;&gt;
+        <timeFormat>HH:mm:ss</timeFormat>
+-->
+        <!-- custom javascript -->
+        <scripts>
             <![CDATA[
-            $(document).ready(function(){
-            }))))]
-        </scripts>-->
+        $(document).ready(function() {
+
+        });
+      ]]>
+        </scripts>
+
+        <!-- custom styles -->
+        <styles>
+            <![CDATA[
+
+      ]]>
+        </styles>
     </configuration>
 </extentreports>

@@ -22,42 +22,42 @@ public class IOSDriverManager {
 //        service.start();
         IOSDeviceConfig iosDeviceConfig = IOSDeviceManager.getInstance();
         String IOS_AppType = ppty.getProperty("appType");
-        XCUITestOptions ios= new XCUITestOptions();
+        XCUITestOptions iosOptions= new XCUITestOptions();
         switch(IOS_AppType.toUpperCase())
         {
             case "NATIVE":
-                 ios.setPlatformName(iosDeviceConfig.getPlatformName());
-                 ios.setAutomationName(iosDeviceConfig.getAutomationName());
-                 ios.setDeviceName(iosDeviceConfig.getDeviceName());
-                 ios.setPlatformVersion(iosDeviceConfig.getPlatformVersion());
-                 ios.setUdid(iosDeviceConfig.getUdid());
-                 ios.setDerivedDataPath(iosDeviceConfig.getDerivedDataPath());
-                 ios.setWdaLocalPort(Integer.valueOf(iosDeviceConfig.getWdaLocalPort()));
-                 ios.setApp(System.getProperty("user.dir")+iosDeviceConfig.getAppPath());
+                iosOptions.setPlatformName(iosDeviceConfig.getPlatformName());
+                iosOptions.setAutomationName(iosDeviceConfig.getAutomationName());
+                iosOptions.setDeviceName(iosDeviceConfig.getDeviceName());
+                iosOptions.setPlatformVersion(iosDeviceConfig.getPlatformVersion());
+                iosOptions.setUdid(iosDeviceConfig.getUdid());
+                iosOptions.setDerivedDataPath(iosDeviceConfig.getDerivedDataPath());
+                iosOptions.setWdaLocalPort(Integer.valueOf(iosDeviceConfig.getWdaLocalPort()));
+                iosOptions.setApp(System.getProperty("user.dir")+iosDeviceConfig.getAppPath());
                 break;
 
             case "HYBRIDE":
 
                 //platform capabilities
-                ios.setPlatformName(iosDeviceConfig.getPlatformName());
-                ios.setDeviceName(iosDeviceConfig.getDeviceName());
-                ios.setAutomationName(iosDeviceConfig.getAutomationName());
-                ios.setPlatformVersion(iosDeviceConfig.getPlatformVersion());
+                iosOptions.setPlatformName(iosDeviceConfig.getPlatformName());
+                iosOptions.setDeviceName(iosDeviceConfig.getDeviceName());
+                iosOptions.setAutomationName(iosDeviceConfig.getAutomationName());
+                iosOptions.setPlatformVersion(iosDeviceConfig.getPlatformVersion());
                 //ios.setApp(iosDeviceConfig.getAppPath());
 
                 //app capabilities
-                ios.setBundleId("com.demo.ios");
-                ios.setNoReset(true);
-                ios.setFullReset(false);
+                iosOptions.setBundleId("com.demo.ios");
+                iosOptions.setNoReset(true);
+                iosOptions.setFullReset(false);
                 break;
 
             case "WEBAPP":
-                ios.setPlatformName(iosDeviceConfig.getPlatformName());
-                ios.setDeviceName(iosDeviceConfig.getDeviceName());
-                ios.setAutomationName(iosDeviceConfig.getAutomationName());
-                ios.setPlatformVersion(iosDeviceConfig.getPlatformVersion());
-                ios.setUdid("emulator-5554");
-                ios.setCapability("browserName", "chrome");
+                iosOptions.setPlatformName(iosDeviceConfig.getPlatformName());
+                iosOptions.setDeviceName(iosDeviceConfig.getDeviceName());
+                iosOptions.setAutomationName(iosDeviceConfig.getAutomationName());
+                iosOptions.setPlatformVersion(iosDeviceConfig.getPlatformVersion());
+                iosOptions.setUdid("emulator-5554");
+                iosOptions.setCapability("browserName", "chrome");
 //                 return new AndroidDriver(new URL(ConfigReader.getAppiumServerurl()), options);
 //                 getDriver().get("https://www.google.com");
                 break;
@@ -65,7 +65,7 @@ public class IOSDriverManager {
             default:
                 throw new RuntimeException("Platform not supported");
         }
-        AppiumDriver iosDriver = new IOSDriver(new URL(IOSConfigReader.IOS_getAppiumServerurl()), ios);
+        AppiumDriver iosDriver = new IOSDriver(new URL(IOSConfigReader.IOS_getAppiumServerurl()), iosOptions);
         iosDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
         System.out.println("IOS Session = " + iosDriver.getSessionId());
         setDriver(iosDriver);

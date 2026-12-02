@@ -13,42 +13,36 @@ public class AppiumDriverManager {
     private static final ThreadLocal<AppiumDriver> TLDriver = new ThreadLocal<>();
     public static Scenario scenario;
 
-    public static AppiumDriver InitializeDriver(String platform) throws MalformedURLException {
-        if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
-            return AndroidDriverManager.createAndroidDriver();
+    public static AppiumDriver InitializeDriver(String platform) throws Exception {
+
+        String executionType = ppty.getProperty("executionType");
+
+        if(executionType.toUpperCase().equalsIgnoreCase("LOCAL")) {
+
+            if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
+                return AndroidDriverManager.createAndroidDriver();
+
+            }
+            else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
+                return IOSDriverManager.CreateIOSDriver();
+            }
 
         }
-        if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
-            return IOSDriverManager.CreateIOSDriver();
+        else if(executionType.toUpperCase().equalsIgnoreCase("REMOTE")) {
+
+            if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
+                return BrowserStackManager.BrowserStackAndroidDriver();
+
+            }
+            else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
+                return BrowserStackManager.BrowserStackIOSDriver();
+            }
+
         }
 
         throw new RuntimeException("Platform not supported");
     }
 
-   /* public static AppiumDriver InitializeDriver() throws MalformedURLException {
-//        service = new AppiumServiceBuilder().withIPAddress("127.0.0.1").usingPort(4723).withTimeout(Duration.ofSeconds(30)).build();
-//        service.start();
-        String platform = ppty.getProperty("PLATFORM");
-        switch (platform.toUpperCase()) {
-            case "ANDROID":
-                AndroidDriverManager.createAndroidDriver();
-                break;
-
-            case "IOS":
-                IOSDriverManager.CreateIOSDriver();
-                break;
-
-            case "ANDROID_IOS":
-                IOSDriverManager.CreateIOSDriver();
-                AndroidDriverManager.createAndroidDriver();
-                break;
-
-            default:
-                throw new RuntimeException("Platform not supported");
-        }
-        return getDriver();
-    }
-*/
     public static AppiumDriver getDriver() {
         AppiumDriver driver = TLDriver.get();
         if (driver == null) {

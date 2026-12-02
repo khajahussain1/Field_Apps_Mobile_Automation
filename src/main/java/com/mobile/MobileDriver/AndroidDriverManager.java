@@ -23,50 +23,50 @@ public class AndroidDriverManager {
 //        service.start();
         AndroidDeviceConfig deviceConfig = AndroidDeviceManager.getInstance();
         String Android_AppType = ppty.getProperty("appType");
-        UiAutomator2Options android= new UiAutomator2Options();
+        UiAutomator2Options androidOptions= new UiAutomator2Options();
         switch(Android_AppType.toUpperCase())
         {
             case "NATIVE":
-                android.setPlatformName(deviceConfig.getPlatformName());
-                android.setDeviceName(deviceConfig.getDeviceName());
-                android.setAutomationName(deviceConfig.getAutomationName());
-                android.setPlatformVersion(deviceConfig.getPlatformVersion());
-                android.setUdid(deviceConfig.getUdid());
-                android.setSystemPort(deviceConfig.getSystemPort());
-                android.setChromedriverPort(deviceConfig.getChromeDriverPort());
-                android.setMjpegServerPort(deviceConfig.getMjpegServerPort());
-                android.setApp(System.getProperty("user.dir")+deviceConfig.getAppPath());
-                android.setAppPackage(deviceConfig.getAppPackage());
-                android.setAppActivity(deviceConfig.getAppActivity());
-                android.setNoReset(false);
-                android.setFullReset(true);
+                androidOptions.setPlatformName(deviceConfig.getPlatformName());
+                androidOptions.setDeviceName(deviceConfig.getDeviceName());
+                androidOptions.setAutomationName(deviceConfig.getAutomationName());
+                androidOptions.setPlatformVersion(deviceConfig.getPlatformVersion());
+                androidOptions.setUdid(deviceConfig.getUdid());
+                androidOptions.setSystemPort(deviceConfig.getSystemPort());
+                androidOptions.setChromedriverPort(deviceConfig.getChromeDriverPort());
+                androidOptions.setMjpegServerPort(deviceConfig.getMjpegServerPort());
+                androidOptions.setApp(System.getProperty("user.dir")+deviceConfig.getAppPath());
+                androidOptions.setAppPackage(deviceConfig.getAppPackage());
+                androidOptions.setAppActivity(deviceConfig.getAppActivity());
+                androidOptions.setNoReset(false);
+                androidOptions.setFullReset(true);
                 System.out.println("Driver started"+deviceConfig.getDeviceName());
                 break;
 
             case "HYBRIDE":
-                android.setPlatformName(deviceConfig.getPlatformName());
-                android.setDeviceName(deviceConfig.getDeviceName());
-                android.setAutomationName(deviceConfig.getAutomationName());
+                androidOptions.setPlatformName(deviceConfig.getPlatformName());
+                androidOptions.setDeviceName(deviceConfig.getDeviceName());
+                androidOptions.setAutomationName(deviceConfig.getAutomationName());
                 //android.setPlatformVersion(deviceConfig.getPlatformVersion());
-                android.setUdid(deviceConfig.getUdid());
-                android.setSystemPort(deviceConfig.getSystemPort());
-                android.setChromedriverPort(deviceConfig.getChromeDriverPort());
-                android.setMjpegServerPort(deviceConfig.getMjpegServerPort());
-                android.setApp(deviceConfig.getAppPath());
-                android.setAppPackage(deviceConfig.getAppPackage());
-                android.setAppActivity(deviceConfig.getAppActivity());
-                android.setNoReset(false);
-                android.setFullReset(true);
+                androidOptions.setUdid(deviceConfig.getUdid());
+                androidOptions.setSystemPort(deviceConfig.getSystemPort());
+                androidOptions.setChromedriverPort(deviceConfig.getChromeDriverPort());
+                androidOptions.setMjpegServerPort(deviceConfig.getMjpegServerPort());
+                androidOptions.setApp(deviceConfig.getAppPath());
+                androidOptions.setAppPackage(deviceConfig.getAppPackage());
+                androidOptions.setAppActivity(deviceConfig.getAppActivity());
+                androidOptions.setNoReset(false);
+                androidOptions.setFullReset(true);
                 System.out.println("Driver started"+deviceConfig.getDeviceName());
                 break;
 
             case "WEBAPP":
-                android.setPlatformName(deviceConfig.getPlatformName());
-                android.setDeviceName(deviceConfig.getDeviceName());
-                android.setAutomationName(deviceConfig.getAutomationName());
+                androidOptions.setPlatformName(deviceConfig.getPlatformName());
+                androidOptions.setDeviceName(deviceConfig.getDeviceName());
+                androidOptions.setAutomationName(deviceConfig.getAutomationName());
                 //android.setPlatformVersion(deviceConfig.getPlatformVersion());
-                android.setUdid("emulator-5554");
-                android.setCapability("browserName", "chrome");
+                androidOptions.setUdid("emulator-5554");
+                androidOptions.setCapability("browserName", "chrome");
 //                 return new AndroidDriver(new URL(ConfigReader.getAppiumServerurl()), options);
 //                 getDriver().get("https://www.google.com");
                 break;
@@ -74,7 +74,7 @@ public class AndroidDriverManager {
             default:
                 throw new RuntimeException("Platform not supported");
         }
-        AppiumDriver androidDriver= new AndroidDriver(new URL(AndroidConfigReader.Android_getAppiumServerurl()), android);
+        AppiumDriver androidDriver= new AndroidDriver(new URL(AndroidConfigReader.Android_getAppiumServerurl()), androidOptions);
         androidDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
         setDriver(androidDriver);
         System.out.println("ANDROID Session = " + androidDriver.getSessionId());
