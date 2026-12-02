@@ -6,9 +6,17 @@
   <component name="ChangeListManager">
     <list default="true" id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TestngXML/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TestngXML/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/AndroidConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/AndroidConfigReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/IOSConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/IOSConfigReader.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AndroidDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AndroidDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AppiumDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AppiumDriverManager.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/IOSDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/IOSDriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/Comman_Methods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommanMethods.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/Login.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/Login.feature" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,71 +28,113 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
-    </decayedCancelled>
-    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
       <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="S30" value="1.000001994326892" />
+      <entry key="S60" value="1.0014122063914488" />
+      <entry key="M2" value="1.0375793346328652" />
+      <entry key="M5" value="1.2691408592217912" />
+      <entry key="M10" value="1.5187878749756891" />
+      <entry key="M15" value="1.645644136850162" />
+      <entry key="M30" value="1.8035198422255432" />
+      <entry key="H1" value="1.8963926830499807" />
+      <entry key="H2" value="1.946780166168462" />
+      <entry key="H4" value="1.9730262926398558" />
+      <entry key="D1" value="1.9954530065318319" />
+      <entry key="W1" value="1.9993491601043962" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="9.703714234220897E-222" />
+      <entry key="S5" value="3.933464177764952E-89" />
+      <entry key="S10" value="6.27173355442094E-45" />
+      <entry key="S30" value="1.8441484018624325E-15" />
+      <entry key="S60" value="4.2943549013355105E-8" />
+      <entry key="M2" value="2.072282534148158E-4" />
+      <entry key="M5" value="0.03361859711789239" />
+      <entry key="M10" value="0.18335374857878523" />
+      <entry key="M15" value="0.32274525219824407" />
+      <entry key="M30" value="0.5681067260631967" />
+      <entry key="H1" value="0.7537285493220995" />
+      <entry key="H2" value="0.8681754139124764" />
+      <entry key="H4" value="0.9317593111487946" />
+      <entry key="D1" value="0.9882889894292958" />
+      <entry key="W1" value="0.9983185402998129" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.267812113418444E-7" />
-      <entry key="MS500" value="0.053215856734309064" />
-      <entry key="S2" value="0.48029743197673835" />
-      <entry key="S5" value="0.7457686206959089" />
-      <entry key="S10" value="0.863578960313363" />
-      <entry key="S30" value="0.9522858933480808" />
-      <entry key="S60" value="0.9758513684716955" />
-      <entry key="M2" value="0.9878518960207018" />
-      <entry key="M5" value="0.995122933585124" />
-      <entry key="M10" value="0.9975584862979835" />
-      <entry key="M15" value="0.9983716611467939" />
-      <entry key="M30" value="0.9991854988673494" />
-      <entry key="H1" value="0.9995926664733737" />
-      <entry key="H2" value="0.9997963124923864" />
-      <entry key="H4" value="0.9998981510595899" />
-      <entry key="D1" value="0.9999830244561919" />
-      <entry key="W1" value="0.9999975749046699" />
+      <entry key="MS100" value="0.23325824788420185" />
+      <entry key="MS500" value="0.7474246243174691" />
+      <entry key="S2" value="0.9298049426131618" />
+      <entry key="S5" value="0.9713074955416333" />
+      <entry key="S10" value="0.9855493369393707" />
+      <entry key="S30" value="0.9951617154559154" />
+      <entry key="S60" value="0.9989889288669066" />
+      <entry key="M2" value="1.036568517426051" />
+      <entry key="M5" value="1.3021010833245734" />
+      <entry key="M10" value="1.7014424009462448" />
+      <entry key="M15" value="1.9676946704202587" />
+      <entry key="M30" value="2.371078339516286" />
+      <entry key="H1" value="2.649771191816011" />
+      <entry key="H2" value="2.814757159803114" />
+      <entry key="H4" value="2.90467989419252" />
+      <entry key="D1" value="2.9837234146959126" />
+      <entry key="W1" value="2.997665021530542" />
     </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MvGWnH3wlDemaRmJcYfcWrBVJF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Shell Script.start-appium-servers.sh.executor": "Run",
     "TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml.executor": "Run",
     "git-widget-placeholder": "main",
-    "node.js.selected.package.tslint": "(autodetect)"
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/src/test/resources",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/test/resources" />
+      <recent name="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml">
+    <configuration name="start-appium-servers.sh" type="ShConfigurationType" temporary="true">
+      <option name="SCRIPT_TEXT" value="" />
+      <option name="INDEPENDENT_SCRIPT_PATH" value="true" />
+      <option name="SCRIPT_PATH" value="$PROJECT_DIR$/scripts/start-appium-servers.sh" />
+      <option name="SCRIPT_OPTIONS" value="" />
+      <option name="INDEPENDENT_SCRIPT_WORKING_DIRECTORY" value="true" />
+      <option name="SCRIPT_WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
+      <option name="INDEPENDENT_INTERPRETER_PATH" value="true" />
+      <option name="INTERPRETER_PATH" value="/usr/bin/env" />
+      <option name="INTERPRETER_OPTIONS" value="bash" />
+      <option name="EXECUTE_IN_TERMINAL" value="true" />
+      <option name="EXECUTE_SCRIPT_FILE" value="true" />
+      <envs />
+      <method v="2" />
+    </configuration>
     <configuration name="/Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="Field_Apps_Mobile_Automation" />
       <option name="SUITE_NAME" value="$PROJECT_DIR$/TestngXML/testng.xml" />
@@ -98,10 +148,29 @@
     <recent_temporary>
       <list>
         <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml" />
+        <item itemvalue="Shell Script.start-appium-servers.sh" />
       </list>
     </recent_temporary>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="" />
+      <created>1796223663325</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796223663325</updated>
+    </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>

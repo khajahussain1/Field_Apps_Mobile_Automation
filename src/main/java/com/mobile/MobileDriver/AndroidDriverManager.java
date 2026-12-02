@@ -76,7 +76,7 @@ public class AndroidDriverManager {
         }
         AppiumDriver androidDriver= new AndroidDriver(new URL(AndroidConfigReader.Android_getAppiumServerurl()), androidOptions);
         androidDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
-        setDriver(androidDriver);
+        //setDriver(androidDriver);
         System.out.println("ANDROID Session = " + androidDriver.getSessionId());
         System.out.println("ANDROID driver :"+androidDriver);
         return (AndroidDriver) androidDriver;

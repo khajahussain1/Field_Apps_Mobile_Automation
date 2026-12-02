@@ -6,7 +6,7 @@ import java.util.Properties;
 
 
 public class IOSConfigReader {
-private static final String CONFIG_FILE_PATH = "src/test/resources/device_properties/IOSDevice.properties";
+private static final String CONFIG_FILE_PATH = "src/test/resources/deviceProperties/IOS.properties";
 public static Properties IOS_ppty;
 
 static{

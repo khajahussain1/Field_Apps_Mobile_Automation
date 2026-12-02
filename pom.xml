@@ -139,11 +139,11 @@
             <artifactId>browserstack-local-java</artifactId>
             <version>1.1.5</version>
         </dependency>
-        <dependency>
+        <!--<dependency>
             <groupId>com.browserstack</groupId>
             <artifactId>browserstack-java-sdk</artifactId>
             <version>LATEST</version>
-        </dependency>
+        </dependency>-->
         <dependency>
             <groupId>io.qameta.allure</groupId>
             <artifactId>allure-cucumber7-jvm</artifactId>

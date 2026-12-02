@@ -68,7 +68,7 @@ public class IOSDriverManager {
         AppiumDriver iosDriver = new IOSDriver(new URL(IOSConfigReader.IOS_getAppiumServerurl()), iosOptions);
         iosDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
         System.out.println("IOS Session = " + iosDriver.getSessionId());
-        setDriver(iosDriver);
+        //setDriver(iosDriver);
         System.out.println("iosDriver :"+iosDriver);
         return (IOSDriver) iosDriver;
 

@@ -6,7 +6,7 @@ import java.util.Properties;
 
 
 public class AndroidConfigReader {
-private static final String CONFIG_FILE_PATH = "src/test/resources/device_properties/AndroidDevice.properties";
+private static final String CONFIG_FILE_PATH = "src/test/resources/deviceProperties/Android.properties";
 public static Properties Android_ppty;
 
 static{

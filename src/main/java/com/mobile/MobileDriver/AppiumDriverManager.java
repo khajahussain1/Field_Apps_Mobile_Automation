@@ -16,31 +16,47 @@ public class AppiumDriverManager {
     public static AppiumDriver InitializeDriver(String platform) throws Exception {
 
         String executionType = ppty.getProperty("executionType");
+        AppiumDriver driver = null;
 
         if(executionType.toUpperCase().equalsIgnoreCase("LOCAL")) {
 
             if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
-                return AndroidDriverManager.createAndroidDriver();
+                //return AndroidDriverManager.createAndroidDriver();
+                driver = AndroidDriverManager.createAndroidDriver();
 
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
-                return IOSDriverManager.CreateIOSDriver();
+                //return IOSDriverManager.CreateIOSDriver();
+                driver = AndroidDriverManager.createAndroidDriver();
+                driver = IOSDriverManager.CreateIOSDriver();
             }
 
         }
         else if(executionType.toUpperCase().equalsIgnoreCase("REMOTE")) {
 
             if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
-                return BrowserStackManager.BrowserStackAndroidDriver();
+                //return BrowserStackManager.BrowserStackAndroidDriver();
+                driver = BrowserStackManager.BrowserStackAndroidDriver();
 
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
-                return BrowserStackManager.BrowserStackIOSDriver();
+                //return BrowserStackManager.BrowserStackIOSDriver();
+                driver = BrowserStackManager.BrowserStackIOSDriver();
             }
 
         }
 
-        throw new RuntimeException("Platform not supported");
+        if (driver == null) {
+            throw new RuntimeException("Driver initialization failed. Platform: " + platform + ", Execution: " + executionType);
+        }
+        // Store driver in ThreadLocal
+        TLDriver.set(driver);
+
+        System.out.println("Platform: " + platform);
+        System.out.println("Execution: " + executionType);
+        System.out.println("Session ID: " + driver.getSessionId());
+
+        return TLDriver.get();
     }
 
     public static AppiumDriver getDriver() {
