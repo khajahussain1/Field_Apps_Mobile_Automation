@@ -5,18 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/test/resources/testData/IMPORTANT SQL QUERIES.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/testData/SQL material.rtf" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/TestngXML/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TestngXML/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/browserstack.yml" beforeDir="false" afterPath="$PROJECT_DIR$/browserstack.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/AndroidConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/AndroidConfigReader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/IOSConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/IOSConfigReader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AndroidDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AndroidDriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AppiumDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AppiumDriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/IOSDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/IOSDriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/Login.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/Login.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AndroidDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AndroidDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/AppiumDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/BrowserStackManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/BrowserStackManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/MobileDriver/IOSDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/IOSDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/LoginPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommanMethods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommanMethods.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/MyTestResults.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/MyTestResults.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/WaitUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/WaitUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/LoginSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/LoginSteps.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -94,32 +98,97 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Shell Script.start-appium-servers.sh.executor": "Run",
-    "TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml.executor": "Run",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/src/test/resources",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;BROWSERSTACK_PLUGIN_ENABLED&quot;: &quot;true&quot;,
+    &quot;Maven.Field_Apps_Mobile_Automation [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Field_Apps_Mobile_Automation [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Field_Apps_Mobile_Automation [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Shell Script.start-appium-servers.sh.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/src/test/resources/testData&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/test/resources/testData" />
       <recent name="$PROJECT_DIR$/src/test/resources" />
       <recent name="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml">
+  <component name="RunManager" selected="Maven.Field_Apps_Mobile_Automation [install]">
+    <configuration name="Field_Apps_Mobile_Automation [clean]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="clean" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" value="pom.xml" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="Field_Apps_Mobile_Automation [install]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="install" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" value="pom.xml" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
     <configuration name="start-appium-servers.sh" type="ShConfigurationType" temporary="true">
       <option name="SCRIPT_TEXT" value="" />
       <option name="INDEPENDENT_SCRIPT_PATH" value="true" />
@@ -147,6 +216,8 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Maven.Field_Apps_Mobile_Automation [install]" />
+        <item itemvalue="Maven.Field_Apps_Mobile_Automation [clean]" />
         <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml" />
         <item itemvalue="Shell Script.start-appium-servers.sh" />
       </list>

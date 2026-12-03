@@ -1,15 +1,10 @@
 package com.mobile.stepDefination;
 
-import com.mobile.MobileDriver.AppiumDriverManager;
-import com.mobile.MobileDriver.BrowserStackManager;
+import com.mobile.DriverFactory.AppiumDriverManager;
 import com.mobile.Utilities.*;
-import io.appium.java_client.AppiumDriver;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
 import io.cucumber.java.Scenario;
-
-import java.net.MalformedURLException;
-import java.sql.DriverManager;
 
 import static com.mobile.ConfigReader.ConfigReader.ppty;
 import static com.mobile.Utilities.MyService.getInstance;

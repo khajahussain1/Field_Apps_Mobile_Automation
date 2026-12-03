@@ -6,7 +6,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
 
-import static com.mobile.MobileDriver.AppiumDriverManager.getDriver;
+import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
 
 public class WaitUtils{
     private static WebDriverWait wait;

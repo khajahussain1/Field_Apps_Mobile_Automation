@@ -1,4 +1,4 @@
-package com.mobile.MobileDriver;
+package com.mobile.DriverFactory;
 
 import com.mobile.DeviceManager.AndroidDeviceManager;
 import com.mobile.ConfigReader.AndroidConfigReader;
@@ -13,7 +13,6 @@ import java.net.URL;
 import java.time.Duration;
 
 import static com.mobile.ConfigReader.ConfigReader.ppty;
-import static com.mobile.MobileDriver.AppiumDriverManager.setDriver;
 
 public class AndroidDriverManager {
     private static AppiumDriverLocalService service;

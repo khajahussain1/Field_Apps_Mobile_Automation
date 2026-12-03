@@ -8,7 +8,7 @@ import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebElement;
 import org.apache.log4j.Logger;
 
-import static com.mobile.MobileDriver.AppiumDriverManager.getDriver;
+import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
 
 
 public class CommanMethods {

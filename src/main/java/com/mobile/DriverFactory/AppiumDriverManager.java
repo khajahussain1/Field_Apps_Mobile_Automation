@@ -1,9 +1,7 @@
-package com.mobile.MobileDriver;
+package com.mobile.DriverFactory;
 
 import io.appium.java_client.AppiumDriver;
 import io.cucumber.java.Scenario;
-
-import java.net.MalformedURLException;
 
 import static com.mobile.ConfigReader.ConfigReader.ppty;
 

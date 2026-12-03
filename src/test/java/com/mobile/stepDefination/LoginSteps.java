@@ -4,7 +4,7 @@ import com.mobile.Pages.LoginPage;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.When;
 
-import static com.mobile.MobileDriver.AppiumDriverManager.getDriver;
+import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
 
 
 public class LoginSteps {

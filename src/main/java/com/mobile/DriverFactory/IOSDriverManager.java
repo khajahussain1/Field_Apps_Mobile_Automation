@@ -1,4 +1,4 @@
-package com.mobile.MobileDriver;
+package com.mobile.DriverFactory;
 
 import com.mobile.DeviceConfig.IOSDeviceConfig;
 import com.mobile.DeviceManager.IOSDeviceManager;
@@ -11,7 +11,6 @@ import java.net.MalformedURLException;
 import java.net.URL;
 import java.time.Duration;
 import static com.mobile.ConfigReader.ConfigReader.ppty;
-import static com.mobile.MobileDriver.AppiumDriverManager.setDriver;
 
 public class IOSDriverManager {
 

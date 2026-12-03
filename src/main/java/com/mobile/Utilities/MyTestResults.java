@@ -11,7 +11,7 @@ import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Date;
 
-import static com.mobile.MobileDriver.AppiumDriverManager.getDriver;
+import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
 
 
 public class MyTestResults {

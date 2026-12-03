@@ -10,7 +10,7 @@ import org.openqa.selenium.support.PageFactory;
 
 import java.time.Duration;
 
-import static com.mobile.MobileDriver.AppiumDriverManager.getDriver;
+import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
 
 
 public class LoginPage {
