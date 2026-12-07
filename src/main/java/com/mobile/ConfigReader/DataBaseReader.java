@@ -5,7 +5,6 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.support.ui.Select;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
@@ -94,8 +93,8 @@ public class DataBaseReader {
 				driver.findElement(By.id("email")).sendKeys(Email);
 				
 				driver.findElement(By.id("tel")).sendKeys(phone);
-				Select se = new Select(driver.findElement(By.name("sgender")));
-				se.selectByVisibleText(Gender);
+//				Select se = new Select(driver.findElement(By.name("sgender")));
+//				se.selectByVisibleText(Gender);
 				i++;
 				
 				//GetScreenShot();

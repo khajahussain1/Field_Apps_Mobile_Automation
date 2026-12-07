@@ -1,0 +1,25 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+framework: cucumber-testng
+
+projectName: Android Automation
+buildName: Android Regression
+
+browserstackLocal: true
+
+debug: true
+networkLogs: true
+video: true
+
+app: ./apps/MyAndroidApp.apk
+
+platforms:
+
+  - platformName: android
+    deviceName: Samsung Galaxy S24
+    platformVersion: "14.0"
+
+  - platformName: android
+    deviceName: Google Pixel 8
+    platformVersion: "14.0"

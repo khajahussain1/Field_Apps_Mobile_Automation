@@ -9,12 +9,12 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <webdrivermanager.version>5.2.1</webdrivermanager.version>
+        <!--<webdrivermanager.version>5.2.1</webdrivermanager.version>-->
         <testng.version>7.12.0</testng.version>
-        <selenium.version>4.49.0</selenium.version>
+        <selenium.version>4.42.0</selenium.version>
         <appium.version>10.1.1</appium.version>
         <cucumber.version>7.34.9</cucumber.version>
-        <log4j.version>2.14.1</log4j.version>
+        <log4j.version>2.24.3</log4j.version>
     </properties>
 
     <build>
@@ -56,7 +56,7 @@
                         <parallel>tests</parallel>
                         <threadCount>2</threadCount>
                     <suiteXmlFiles>
-                        <suiteXmlFile>testng.xml</suiteXmlFile>
+                        <suiteXmlFile>${project.basedir}/testng.xml</suiteXmlFile>
                     </suiteXmlFiles>
                     <properties>
                         <property>

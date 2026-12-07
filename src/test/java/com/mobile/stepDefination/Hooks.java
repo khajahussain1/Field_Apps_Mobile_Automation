@@ -74,7 +74,7 @@ public class Hooks {
 
         }
         getInstance().flush(0);
-        AppiumDriverManager.quitDriver();
+        //AppiumDriverManager.quitDriver();
 
     }
 

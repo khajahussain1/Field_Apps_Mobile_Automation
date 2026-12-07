@@ -7,6 +7,9 @@ import static com.mobile.ConfigReader.ConfigReader.ppty;
 
 public class AppiumDriverManager {
 
+//    private AppiumDriverManager(){
+//
+//    }
     //    public static AppiumDriverLocalService service;
     private static final ThreadLocal<AppiumDriver> TLDriver = new ThreadLocal<>();
     public static Scenario scenario;
@@ -25,7 +28,7 @@ public class AppiumDriverManager {
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
                 //return IOSDriverManager.CreateIOSDriver();
-                driver = AndroidDriverManager.createAndroidDriver();
+                //driver = AndroidDriverManager.createAndroidDriver();
                 driver = IOSDriverManager.CreateIOSDriver();
             }
 

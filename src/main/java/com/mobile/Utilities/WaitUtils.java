@@ -30,7 +30,7 @@ public class WaitUtils{
     }
 
     public static void VisibilityOfElement(WebElement element) throws InterruptedException {
-        WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(100));
+        //WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(100));
         wait.until(ExpectedConditions.visibilityOf(element));
 
     }

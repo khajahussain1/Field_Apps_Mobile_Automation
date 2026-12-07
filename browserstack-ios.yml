@@ -1,0 +1,25 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+framework: cucumber-testng
+
+projectName: IOS Automation
+buildName: IOS Regression
+
+browserstackLocal: true
+
+debug: true
+networkLogs: true
+video: true
+
+app: ./apps/MyIOSApp.ipa
+
+platforms:
+
+  - platformName: ios
+    deviceName: iPhone 15
+    platformVersion: "17"
+
+  - platformName: ios
+    deviceName: iPhone 14
+    platformVersion: "16"
