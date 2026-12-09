@@ -1,0 +1,6 @@
+19:46:22.547 [ApplicationImpl pooled thread 4] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:46:22.548 [ApplicationImpl pooled thread 4] INFO  com.browserstack.sdk.utils.Helpers - true
+19:46:22.549 [ApplicationImpl pooled thread 4] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+19:48:46.758 [ApplicationImpl pooled thread 6] INFO  c.b.s.l.BrowserStackRunExtension - testng
+19:48:46.758 [ApplicationImpl pooled thread 6] INFO  com.browserstack.sdk.utils.Helpers - true
+19:48:46.759 [ApplicationImpl pooled thread 6] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
