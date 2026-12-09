@@ -30,8 +30,7 @@ public class AppiumDriverManager {
                 //return IOSDriverManager.CreateIOSDriver();
                 //driver = AndroidDriverManager.createAndroidDriver();
                 //driver = IOSDriverManager.CreateIOSDriver();
-                AndroidDriverManager.createAndroidDriver();
-                IOSDriverManager.CreateIOSDriver();
+                driver = IOSDriverManager.CreateIOSDriver();
             }
 
         }

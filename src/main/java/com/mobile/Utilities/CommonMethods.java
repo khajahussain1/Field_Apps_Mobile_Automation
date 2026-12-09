@@ -180,7 +180,7 @@ public class CommonMethods {
                     "percent", 0.75));
            // getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().xpath(\""+element+"\"))"));
         }else{
-            getDriver().executeScript("mobile: scroll", Map.of("elementId", ((RemoteWebElement) element).getId()), "direction", direction);
+            //getDriver().executeScript("mobile: scroll", Map.of("elementId", ((RemoteWebElement) element).getId()), "direction", direction);
         }
     }
 
