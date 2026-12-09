@@ -5,8 +5,8 @@ pipeline {
         BROWSERSTACK_USERNAME = credentials('browserstack-username')
         BROWSERSTACK_ACCESS_KEY = credentials('browserstack-access-key')
 
-        ANDROID_APP = './apps/MyAndroidApp.apk'
-        IOS_APP = './apps/MyIOSApp.ipa'
+        ANDROID_APP = './apps/AndroidApps/Android.SauceLabs.apk'
+        IOS_APP = './apps/IOSApps/IOS.Simulator.app'
     }
 
     stages {

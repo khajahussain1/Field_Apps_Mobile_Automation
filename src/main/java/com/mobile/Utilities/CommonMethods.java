@@ -193,7 +193,7 @@ public class CommonMethods {
             getDriver().executeScript("mobile: scroll", Map.of("direction", direction));
 
         }else{
-            getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector()).scrollIntoView(new UiSelector().text(\""+FINISH+"\"))"));
+            //getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector()).scrollIntoView(new UiSelector().text(\""+FINISH+"\"))"));
         }
     }
 

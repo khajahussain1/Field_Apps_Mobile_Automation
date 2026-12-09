@@ -1,8 +1,9 @@
+
 #userName: khajahussain1
 #accessKey: DobiRV5fTfAKUywejLHs
 
-userName: khajahussain1
-accessKey: DobiRV5fTfAKUywejLHs
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
 
 framework: cucumber-testng
 

@@ -1,4 +1,4 @@
-Feature: login to the Android app in the field app
+Feature: login to the app
 
 #  @android
 #  Scenario: android login to the application
@@ -9,7 +9,7 @@ Feature: login to the Android app in the field app
 #    Given login to the ios application with valid credentials
 
   @android
-  Scenario: Valid user can log in
+  Scenario: Login to the app with valid credentials in android
     Given the mobile app is launched
 #    When I enter username "standard_user"
 #    And I enter password "secret_sauce"
@@ -17,7 +17,7 @@ Feature: login to the Android app in the field app
     #Then the home screen should be displayed
 
   @ios
-  Scenario: Valid user can log in
+  Scenario: Login to the app with valid credentials ios
     Given the mobile app is launched
 #    When I enter username "standard_user"
 #    And I enter password "secret_sauce"
