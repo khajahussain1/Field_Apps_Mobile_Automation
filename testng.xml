@@ -4,10 +4,10 @@
 <suite name="Mobile Suite" parallel="tests" thread-count="2">
 
    <test name="Android">
-        <parameter name="platform" value="ios"/>
+        <parameter name="platform" value="Android"/>
         <classes>
-            <!--<class name="com.mobile.TestRunner.AndroidTestRunner"/>-->
-           <class name="com.mobile.TestRunner.IOSTestRunner"/>
+            <class name="com.mobile.TestRunner.AndroidTestRunner"/>
+           <!--<class name="com.mobile.TestRunner.IOSTestRunner"/>-->
         </classes>
     </test>
 
