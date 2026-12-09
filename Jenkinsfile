@@ -2,14 +2,28 @@ pipeline {
     agent any
 
     environment {
-        BROWSERSTACK_USERNAME = credentials('browserstack-username')
-        BROWSERSTACK_ACCESS_KEY = credentials('browserstack-access-key')
+        ANDROID_APP = '/Users/poolakhajahussain/.jenkins/workspace/Selenium-Cucumber-Pipeline/apps/AndroidApps/Android.SauceLabs.apk'
 
-        ANDROID_APP = './apps/AndroidApps/Android.SauceLabs.apk'
-        IOS_APP = './apps/IOSApps/IOS.Simulator.app'
     }
 
     stages {
+
+        stage('Checkout') {
+            steps {
+                git branch: 'main',
+                        url: 'https://github.com/khajahussain1/Field_Apps_Mobile_Automation.git'
+            }
+        }
+
+        stage('Verify') {
+            steps {
+                sh '''
+                pwd
+                ls -la
+                find . -name pom.xml
+                '''
+            }
+        }
 
         stage('Android') {
             steps {
@@ -17,10 +31,10 @@ pipeline {
             }
         }
 
-        stage('iOS') {
-            steps {
-                sh 'mvn clean test -Dplatform=ios'
-            }
-        }
+        // stage('iOS') {
+        //     steps {
+        //         sh 'mvn clean test -Dplatform=ios'
+        //     }
+        // }
     }
 }
