@@ -29,7 +29,9 @@ public class AppiumDriverManager {
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
                 //return IOSDriverManager.CreateIOSDriver();
                 //driver = AndroidDriverManager.createAndroidDriver();
-                driver = IOSDriverManager.CreateIOSDriver();
+                //driver = IOSDriverManager.CreateIOSDriver();
+                AndroidDriverManager.createAndroidDriver();
+                IOSDriverManager.CreateIOSDriver();
             }
 
         }
