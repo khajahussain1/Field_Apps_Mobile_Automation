@@ -64,7 +64,7 @@ public class IOSDriverManager {
             default:
                 throw new RuntimeException("Platform not supported");
         }
-        AppiumDriver iosDriver = new IOSDriver(new URL(IOSConfigReader.IOS_getAppiumServerurl()), iosOptions);
+        IOSDriver iosDriver = new IOSDriver(new URL(IOSConfigReader.IOS_getAppiumServerurl()), iosOptions);
         iosDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
         System.out.println("IOS Session = " + iosDriver.getSessionId());
         //setDriver(iosDriver);

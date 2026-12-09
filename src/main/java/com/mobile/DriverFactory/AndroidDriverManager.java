@@ -73,7 +73,7 @@ public class AndroidDriverManager {
             default:
                 throw new RuntimeException("Platform not supported");
         }
-        AppiumDriver androidDriver= new AndroidDriver(new URL(AndroidConfigReader.Android_getAppiumServerurl()), androidOptions);
+        AndroidDriver androidDriver= new AndroidDriver(new URL(AndroidConfigReader.Android_getAppiumServerurl()), androidOptions);
         androidDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
         //setDriver(androidDriver);
         System.out.println("ANDROID Session = " + androidDriver.getSessionId());
