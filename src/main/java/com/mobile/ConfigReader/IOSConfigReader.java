@@ -23,6 +23,12 @@ static{
         return IOS_ppty.getProperty("IOS.appium.server.url");
     }
 
+    public static int IOS_getAppiumServerPort() {
+        String value = IOS_ppty.getProperty("IOS.appium.server.port");
+        int result = value!=null?Integer.parseInt(value) : 0;
+        return result;
+    }
+
     public static String getString(String key) {
         return IOS_ppty.getProperty(key);
     }

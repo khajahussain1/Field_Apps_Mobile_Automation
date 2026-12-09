@@ -1,6 +1,7 @@
 package com.mobile.stepDefination;
 
 import com.mobile.DriverFactory.AppiumDriverManager;
+import com.mobile.DriverFactory.AppiumServerManager;
 import com.mobile.Utilities.*;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
@@ -77,6 +78,19 @@ public class Hooks {
         }
         getInstance().flush(0);
         //AppiumDriverManager.quitDriver();
+
+       // String platform = ConfigReader.getPlatform();
+        String platform = System.getProperty("platform");
+
+        if(platform.equalsIgnoreCase("android"))
+        {
+            AppiumServerManager.stopServer();
+        }
+
+        if(platform.equalsIgnoreCase("ios"))
+        {
+            AppiumServerManager.stopServer();
+        }
 
     }
 

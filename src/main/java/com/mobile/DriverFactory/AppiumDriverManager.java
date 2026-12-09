@@ -1,6 +1,8 @@
 package com.mobile.DriverFactory;
 
 import io.appium.java_client.AppiumDriver;
+import io.appium.java_client.service.local.AppiumDriverLocalService;
+import io.appium.java_client.service.local.AppiumServiceBuilder;
 import io.cucumber.java.Scenario;
 
 import static com.mobile.ConfigReader.ConfigReader.ppty;
@@ -12,7 +14,24 @@ public class AppiumDriverManager {
 //    }
     //    public static AppiumDriverLocalService service;
     private static final ThreadLocal<AppiumDriver> TLDriver = new ThreadLocal<>();
+    private static ThreadLocal<AppiumDriverLocalService> service = new ThreadLocal<>();
     public static Scenario scenario;
+
+    public static void startServer(int port)
+    {
+        AppiumDriverLocalService localService = new AppiumServiceBuilder().usingPort(port).build();
+        localService.start();
+        service.set(localService);
+    }
+
+    public static void stopServer()
+    {
+        if(service.get()!=null)
+        {
+            service.get().stop();
+            service.remove();
+        }
+    }
 
     /*public class AppiumDriverManager {
 

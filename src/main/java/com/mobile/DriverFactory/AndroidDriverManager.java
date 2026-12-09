@@ -20,6 +20,7 @@ public class AndroidDriverManager {
     public static AndroidDriver createAndroidDriver() throws MalformedURLException {
 //        service = new AppiumServiceBuilder().withIPAddress("127.0.0.1").usingPort(4723).withTimeout(Duration.ofSeconds(30)).build();
 //        service.start();
+        AppiumServerManager.startServer(AndroidConfigReader.Android_getAppiumServerPort());
         AndroidDeviceConfig deviceConfig = AndroidDeviceManager.getInstance();
         String Android_AppType = ppty.getProperty("appType");
         UiAutomator2Options androidOptions= new UiAutomator2Options();
@@ -74,6 +75,8 @@ public class AndroidDriverManager {
                 throw new RuntimeException("Platform not supported");
         }
         AppiumDriver androidDriver= new AndroidDriver(new URL(AndroidConfigReader.Android_getAppiumServerurl()), androidOptions);
+//        AppiumDriver androidDriver=  new AndroidDriver(
+//                URI.create(AppiumServerManager.getServerUrl(4723)).toURL(), androidOptions);
         androidDriver.manage().timeouts().implicitlyWait(Duration.ZERO);
         //setDriver(androidDriver);
         System.out.println("ANDROID Session = " + androidDriver.getSessionId());

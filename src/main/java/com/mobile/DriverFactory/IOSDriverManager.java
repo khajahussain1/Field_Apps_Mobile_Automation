@@ -19,6 +19,7 @@ public class IOSDriverManager {
     public static IOSDriver CreateIOSDriver() throws MalformedURLException {
 //        service = new AppiumServiceBuilder().withIPAddress("127.0.0.1").usingPort(4724).withTimeout(Duration.ofSeconds(30)).build();
 //        service.start();
+        AppiumServerManager.startServer(IOSConfigReader.IOS_getAppiumServerPort());
         IOSDeviceConfig iosDeviceConfig = IOSDeviceManager.getInstance();
         String IOS_AppType = ppty.getProperty("appType");
         XCUITestOptions iosOptions= new XCUITestOptions();
