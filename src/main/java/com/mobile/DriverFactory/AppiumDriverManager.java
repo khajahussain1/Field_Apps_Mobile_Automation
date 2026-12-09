@@ -14,6 +14,24 @@ public class AppiumDriverManager {
     private static final ThreadLocal<AppiumDriver> TLDriver = new ThreadLocal<>();
     public static Scenario scenario;
 
+    /*public class AppiumDriverManager {
+
+        public static void initializeDriver(String platform)
+                throws Exception {
+
+            if(platform.equalsIgnoreCase("android")) {
+
+                DriverManager.setDriver(
+                        AndroidDriverManager.createAndroidDriver());
+
+            } else if(platform.equalsIgnoreCase("ios")) {
+
+                DriverManager.setDriver(
+                        IOSDriverManager.createIOSDriver());
+            }
+        }
+    }*/
+
     public static AppiumDriver InitializeDriver(String platform) throws Exception {
 
         String executionType = ppty.getProperty("executionType");
@@ -24,6 +42,7 @@ public class AppiumDriverManager {
             if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
                 //return AndroidDriverManager.createAndroidDriver();
                 driver = AndroidDriverManager.createAndroidDriver();
+                TLDriver.set(driver);
 
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
@@ -31,6 +50,7 @@ public class AppiumDriverManager {
                 //driver = AndroidDriverManager.createAndroidDriver();
                 //driver = IOSDriverManager.CreateIOSDriver();
                 driver = IOSDriverManager.CreateIOSDriver();
+                TLDriver.set(driver);
             }
 
         }
@@ -39,11 +59,13 @@ public class AppiumDriverManager {
             if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
                 //return BrowserStackManager.BrowserStackAndroidDriver();
                 driver = BrowserStackManager.BrowserStackAndroidDriver();
+                TLDriver.set(driver);
 
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
                 //return BrowserStackManager.BrowserStackIOSDriver();
                 driver = BrowserStackManager.BrowserStackIOSDriver();
+                TLDriver.set(driver);
             }
 
         }
@@ -52,7 +74,7 @@ public class AppiumDriverManager {
             throw new RuntimeException("Driver initialization failed. Platform: " + platform + ", Execution: " + executionType);
         }
         // Store driver in ThreadLocal
-        TLDriver.set(driver);
+        //TLDriver.set(driver);
 
         System.out.println("Platform: " + platform);
         System.out.println("Execution: " + executionType);

@@ -145,7 +145,8 @@ public class LoginPage {
         WaitUtils.standedWait(1);
         test_Cart.click();
         WaitUtils.standedWait(1);
-        String platform = ppty.getProperty("PLATFORM");
+//        String platform = ppty.getProperty("PLATFORM");
+        String platform = System.getProperty("platform");
         if(platform.contains("IOS")){
             test_Cart1.click();
             test_Cart1.click();

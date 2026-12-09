@@ -171,7 +171,8 @@ public class CommonMethods {
 
     // Scroll direction: up/down/left/right
     public static void scrollElement(WebElement element, String direction) {
-        String platform = ppty.getProperty("PLATFORM");
+//        String platform = ppty.getProperty("PLATFORM");
+        String platform = System.getProperty("platform");
         if(platform.contains("ANDROID")) {
             WebElement products = getDriver().findElement(AppiumBy.accessibilityId("test-PRODUCTS"));
             js.executeScript("mobile: scrollGesture", Map.of(
@@ -188,7 +189,8 @@ public class CommonMethods {
 
      //ios Scroll
     public static void scrollPage(String direction) {
-        String platform = ppty.getProperty("PLATFORM");
+//        String platform = ppty.getProperty("PLATFORM");
+        String platform = System.getProperty("platform");
         if (platform.contains("IOS")) {
             getDriver().executeScript("mobile: scroll", Map.of("direction", direction));
 

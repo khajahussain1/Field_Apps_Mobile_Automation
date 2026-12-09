@@ -70,6 +70,9 @@ public class IOSDriverManager {
         //setDriver(iosDriver);
         System.out.println("iosDriver :"+iosDriver);
         return (IOSDriver) iosDriver;
+//        URL url = new URL(IOSConfigReader.IOS_getAppiumServerurl());
+//
+//        return new IOSDriver(url, iosOptions);
 
     }
 }

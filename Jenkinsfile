@@ -24,17 +24,22 @@ pipeline {
                 '''
             }
         }
+        stage('Parallel Execution') {
 
-        stage('Android') {
-            steps {
-                sh 'mvn clean test -Dplatform=android'
+            parallel {
+
+                stage('Android') {
+                    steps {
+                        sh 'mvn clean test -Dplatform=android'
+                    }
+                }
+
+                // stage('iOS') {
+                //     steps {
+                //         sh 'mvn clean test -Dplatform=ios'
+                //     }
+                // }
             }
         }
-
-        // stage('iOS') {
-        //     steps {
-        //         sh 'mvn clean test -Dplatform=ios'
-        //     }
-        // }
     }
 }

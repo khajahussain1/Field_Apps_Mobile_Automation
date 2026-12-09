@@ -6,11 +6,19 @@
   <component name="ChangeListManager">
     <list default="true" id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jenkinsfile" beforeDir="false" afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/application.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/application.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/browserstack-plugin.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/browserstack-plugin.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AndroidDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AndroidDriverManager.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/IOSDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/IOSDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/LoginPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommonMethods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommonMethods.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/IOSTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/IOSTestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/deviceProperties/IOS.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/deviceProperties/IOS.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -30,61 +38,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000149447677245" />
-      <entry key="MS500" value="1.108367195439336" />
-      <entry key="S2" value="1.5737523250626624" />
-      <entry key="S5" value="1.8007367928960427" />
-      <entry key="S10" value="1.8948833196647774" />
-      <entry key="S30" value="2.0139416507114847" />
-      <entry key="S60" value="2.293398866660338" />
-      <entry key="M2" value="2.776891280861603" />
-      <entry key="M5" value="3.372619885945528" />
-      <entry key="M10" value="3.8180833443780227" />
-      <entry key="M15" value="4.63315731486151" />
-      <entry key="M30" value="9.12900193127042" />
-      <entry key="H1" value="19.38646616737911" />
-      <entry key="H2" value="36.5803191535244" />
-      <entry key="H4" value="59.9406957390982" />
-      <entry key="D1" value="106.43268064781161" />
-      <entry key="W1" value="119.58823585750757" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000733762" />
+      <entry key="M5" value="1.0001980459831497" />
+      <entry key="M10" value="1.0292580060414291" />
+      <entry key="M15" value="1.1800846075817526" />
+      <entry key="M30" value="2.799795131081569" />
+      <entry key="H1" value="9.607926269117547" />
+      <entry key="H2" value="25.37515767399228" />
+      <entry key="H4" value="49.929609671378955" />
+      <entry key="D1" value="103.8924075295302" />
+      <entry key="W1" value="120.01169733452325" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="3.162333487544347E-279" />
-      <entry key="S10" value="6.278668030643317E-140" />
-      <entry key="S30" value="5.733103626591603E-47" />
-      <entry key="S60" value="1.0554123658294797E-23" />
-      <entry key="M2" value="4.582891981612678E-12" />
-      <entry key="M5" value="4.609387423332252E-5" />
-      <entry key="M10" value="0.01089594362122032" />
-      <entry key="M15" value="0.07161910083257729" />
-      <entry key="M30" value="0.5635445278522806" />
-      <entry key="H1" value="2.3284815647594486" />
-      <entry key="H2" value="7.19161368234441" />
-      <entry key="H4" value="15.758479147658605" />
-      <entry key="D1" value="35.16345525251322" />
-      <entry key="W1" value="40.9331910926246" />
+      <entry key="MS500" value="1.070733141727777E-242" />
+      <entry key="S2" value="3.2167722331996454E-61" />
+      <entry key="S5" value="6.352939483437376E-25" />
+      <entry key="S10" value="8.003235207878611E-13" />
+      <entry key="S30" value="1.1289866019579497E-4" />
+      <entry key="S60" value="0.015824054342715672" />
+      <entry key="M2" value="0.2130792898070587" />
+      <entry key="M5" value="1.1966414005380406" />
+      <entry key="M10" value="2.3391448524958336" />
+      <entry key="M15" value="2.9821985655401635" />
+      <entry key="M30" value="3.9480575977958647" />
+      <entry key="H1" value="5.407275102538829" />
+      <entry key="H2" value="9.466516321099595" />
+      <entry key="H4" value="17.697649800529113" />
+      <entry key="D1" value="38.96568761945272" />
+      <entry key="W1" value="45.73182175125074" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7422737571177762" />
-      <entry key="MS500" value="1.045796217131614" />
-      <entry key="S2" value="1.5526321934421123" />
-      <entry key="S5" value="1.791249143571181" />
-      <entry key="S10" value="1.8899132125310065" />
-      <entry key="S30" value="2.0079431620866517" />
-      <entry key="S60" value="2.2794925429270787" />
-      <entry key="M2" value="2.760212759941945" />
-      <entry key="M5" value="3.3612150080411647" />
-      <entry key="M10" value="3.8219484664087657" />
-      <entry key="M15" value="4.699245114399414" />
-      <entry key="M30" value="9.687640698585167" />
-      <entry key="H1" value="21.70989227135145" />
-      <entry key="H2" value="43.76698098788777" />
-      <entry key="H4" value="75.69484639554162" />
-      <entry key="D1" value="141.59473815248504" />
-      <entry key="W1" value="160.52119870458816" />
+      <entry key="MS100" value="0.5358867312681466" />
+      <entry key="MS500" value="0.8827029962906549" />
+      <entry key="S2" value="0.969289816935065" />
+      <entry key="S5" value="0.9876008614453725" />
+      <entry key="S10" value="0.9937810933232437" />
+      <entry key="S30" value="0.9980305191350338" />
+      <entry key="S60" value="1.014455317877796" />
+      <entry key="M2" value="1.2104713836632082" />
+      <entry key="M5" value="2.192234571360503" />
+      <entry key="M10" value="3.3641028044319103" />
+      <entry key="M15" value="4.158531417148509" />
+      <entry key="M30" value="6.744651892881176" />
+      <entry key="H1" value="15.011695952617911" />
+      <entry key="H2" value="34.83770385510478" />
+      <entry key="H4" value="67.62338026513744" />
+      <entry key="D1" value="142.85668472621813" />
+      <entry key="W1" value="165.7432834499569" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -130,7 +138,7 @@
       <recent name="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.IOSTestRunner">
+  <component name="RunManager" selected="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml">
     <configuration name="Field_Apps_Mobile_Automation [install]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
       <MavenSettings>
         <option name="myGeneralSettings" />
@@ -222,8 +230,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="TestNG.IOSTestRunner" />
         <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml" />
+        <item itemvalue="TestNG.IOSTestRunner" />
         <item itemvalue="TestNG.AndroidTestRunner" />
         <item itemvalue="Shell Script.start-appium-servers.sh" />
         <item itemvalue="Maven.Field_Apps_Mobile_Automation [install]" />
