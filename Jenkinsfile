@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        ANDROID_APP = '/Users/poolakhajahussain/.jenkins/workspace/Selenium-Cucumber-Pipeline/apps/AndroidApps/Android.SauceLabs.apk'
+        apps = '/Users/poolakhajahussain/.jenkins/workspace/Selenium-Cucumber-Pipeline/apps/AndroidApps/Android.SauceLabs.apk'
 
     }
 
