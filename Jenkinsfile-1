@@ -1,0 +1,60 @@
+pipeline {
+    agent any
+
+//     environment {
+//     app = "/Users/poolakhajahussain/.jenkins/workspace/Selenium-Cucumber-Pipeline/apps/AndroidApps/Android.SauceLabs.apk"
+
+// }
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                git branch: 'main',
+                    url: 'https://github.com/khajahussain1/Field_Apps_Mobile_Automation.git'
+            }
+        }
+
+        stage('Verify') {
+            steps {
+                sh '''
+                pwd
+                ls -la
+                find . -name pom.xml
+                '''
+            }
+        }
+        stage('Verify Files') {
+    steps {
+        sh '''
+        echo "WORKSPACE=$WORKSPACE"
+
+        find "$WORKSPACE/apps" -name "*.apk"
+        find "$WORKSPACE/apps" -name "*.app"
+        '''
+    }
+}
+
+       stage('Parallel Execution') {
+
+            parallel {
+
+        stage('Android') {
+            steps {
+                sh 'mvn clean test -Dplatform=android'
+               //sh 'mvn clean test -Dplatform=android -Dapp="$WORKSPACE/apps/AndroidApps/Android.SauceLabs.apk"'
+                cucumber buildStatus: 'UNCHANGED', customCssFiles: '', customJsFiles: '', failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
+            }
+        }
+
+
+        stage('iOS') {
+            steps {
+                sh 'mvn clean test -Dplatform=ios'
+                cucumber buildStatus: 'UNCHANGED', customCssFiles: '', customJsFiles: '', failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
+            }
+        }
+    }
+}
+}
+}
