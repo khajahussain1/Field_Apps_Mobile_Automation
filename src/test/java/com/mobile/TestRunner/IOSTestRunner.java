@@ -10,6 +10,7 @@ import org.testng.annotations.Parameters;
 @CucumberOptions(features = {"src/test/resources/features/"}, glue = {"com.mobile.stepDefination", "Hooks"},
         plugin = {"pretty", "json:target/cucumber-reports/ios/cucumber.json",
                 "html:target/cucumber-reports/ios/cucumber.html",
+                "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:",
                 "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}, dryRun = false, monochrome = false,
          tags = "@ios")
 //"com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:"
@@ -19,7 +20,6 @@ public class IOSTestRunner extends AbstractTestNGCucumberTests {
     @BeforeClass
     @Parameters("platform")
     public void setup(String platform) {
-
         System.setProperty("platform", platform);
     }
 
