@@ -12,10 +12,10 @@
     </test>
 
     <test name="IOS">
-        <parameter name="platform" value="Android"/>
+        <parameter name="platform" value="ios"/>
         <classes>
-            <class name="com.mobile.TestRunner.AndroidTestRunner"/>
-            <!--<class name="com.mobile.TestRunner.IOSTestRunner"/>-->
+            <!--<class name="com.mobile.TestRunner.AndroidTestRunner"/>-->
+            <class name="com.mobile.TestRunner.IOSTestRunner"/>
         </classes>
     </test>
 

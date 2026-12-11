@@ -30,11 +30,11 @@ static{
         }
     }
 
-    public static int Android_getAppiumServerPort() {
-        String value = Android_ppty.getProperty("Android.appium.server.port");
-        int result = value!=null?Integer.parseInt(value) : 0;
-        return result;
-    }
+//    public static int Android_getAppiumServerPort() {
+//        String value = Android_ppty.getProperty("Android.appium.server.port");
+//        int result = value!=null?Integer.parseInt(value) : 0;
+//        return result;
+//    }
 
     public static String getString(String key) {
         return Android_ppty.getProperty(key);

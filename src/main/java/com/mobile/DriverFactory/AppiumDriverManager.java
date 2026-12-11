@@ -8,48 +8,25 @@ import io.cucumber.java.Scenario;
 import static com.mobile.ConfigReader.ConfigReader.ppty;
 
 public class AppiumDriverManager {
-
-//    private AppiumDriverManager(){
-//
-//    }
-    //    public static AppiumDriverLocalService service;
     private static final ThreadLocal<AppiumDriver> TLDriver = new ThreadLocal<>();
-    private static ThreadLocal<AppiumDriverLocalService> service = new ThreadLocal<>();
+    //private static ThreadLocal<AppiumDriverLocalService> service = new ThreadLocal<>();
     public static Scenario scenario;
 
-    public static void startServer(int port)
-    {
-        AppiumDriverLocalService localService = new AppiumServiceBuilder().usingPort(port).build();
-        localService.start();
-        service.set(localService);
-    }
-
-    public static void stopServer()
-    {
-        if(service.get()!=null)
-        {
-            service.get().stop();
-            service.remove();
-        }
-    }
-
-    /*public class AppiumDriverManager {
-
-        public static void initializeDriver(String platform)
-                throws Exception {
-
-            if(platform.equalsIgnoreCase("android")) {
-
-                DriverManager.setDriver(
-                        AndroidDriverManager.createAndroidDriver());
-
-            } else if(platform.equalsIgnoreCase("ios")) {
-
-                DriverManager.setDriver(
-                        IOSDriverManager.createIOSDriver());
-            }
-        }
-    }*/
+//    public static void startServer(int port)
+//    {
+//        AppiumDriverLocalService localService = new AppiumServiceBuilder().usingPort(port).build();
+//        localService.start();
+//        service.set(localService);
+//    }
+//
+//    public static void stopServer()
+//    {
+//        if(service.get()!=null)
+//        {
+//            service.get().stop();
+//            service.remove();
+//        }
+//    }
 
     public static AppiumDriver InitializeDriver(String platform) throws Exception {
 
