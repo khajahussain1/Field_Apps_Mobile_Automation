@@ -72,11 +72,9 @@ pipeline {
                     -Dplatform=android \
                     -Dappium.port=4723
                 '''
-                        cucumber buildStatus: 'UNCHANGED', customCssFiles: '', customJsFiles: '', failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
+                        // cucumber buildStatus: 'UNCHANGED', customCssFiles: '', customJsFiles: '', failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
                         //     sh 'mvn clean test -Dplatform=android'
                         //     -Dappium.port=4723
-                        //   //sh 'mvn clean test -Dplatform=android -Dapp="$WORKSPACE/apps/AndroidApps/Android.SauceLabs.apk"'
-                        //     cucumber buildStatus: 'UNCHANGED', customCssFiles: '', customJsFiles: '', failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
                     }
                 }
 
@@ -92,12 +90,58 @@ pipeline {
             }
         }
     }
+
     post {
+
         always {
+
+            echo "Stopping Appium Servers..."
+
             sh '''
-                kill $(cat appium1.pid) || true
-                kill $(cat appium2.pid) || true
-            '''
+            kill $(cat appium1.pid) || true
+            kill $(cat appium2.pid) || true
+        '''
+
+            echo "Publishing Cucumber Reports..."
+
+            cucumber(
+                    buildStatus: 'UNSTABLE',
+                    fileIncludePattern: '**/cucumber.json',
+                    sortingMethod: 'ALPHABETICAL'
+            )
+
+            echo "Publishing Allure Reports..."
+
+            allure(
+                    includeProperties: false,
+                    jdk: '',
+                    results: [[path: 'allure-results']]
+            )
+
+            echo "Archiving Reports..."
+
+            archiveArtifacts(
+                    artifacts: '''
+                allure-results/**/*,
+                target/cucumber-reports/**/*,
+                target/**/*.html,
+                target/**/*.json
+            ''',
+                    allowEmptyArchive: true
+            )
+        }
+
+        success {
+            echo 'Build Passed ✅'
+        }
+
+        unstable {
+            echo 'Build Unstable ⚠️'
+        }
+
+        failure {
+            echo 'Build Failed ❌'
         }
     }
+
 }
