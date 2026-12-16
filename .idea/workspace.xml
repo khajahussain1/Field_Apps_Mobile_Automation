@@ -1,13 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jenkinsfile" beforeDir="false" afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Jenkinsfile-1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/application.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/browserstack-plugin.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/start-appium-servers.sh" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/start-appium-servers.sh" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/IOSTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/IOSTestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/resources/extent.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/extent.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -27,61 +34,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4413514981453275" />
-      <entry key="MS500" value="1.8490962464468397" />
-      <entry key="S2" value="1.959929261038908" />
-      <entry key="S5" value="1.9837747965077397" />
-      <entry key="S10" value="1.9918542213993646" />
-      <entry key="S30" value="1.9972796891099636" />
-      <entry key="S60" value="2.002177179940098" />
-      <entry key="M2" value="2.154660015186401" />
-      <entry key="M5" value="3.874853091288785" />
-      <entry key="M10" value="7.201451360690005" />
-      <entry key="M15" value="9.65617721994108" />
-      <entry key="M30" value="13.715851322928204" />
-      <entry key="H1" value="18.09748453324069" />
-      <entry key="H2" value="28.37359589216815" />
-      <entry key="H4" value="50.69790318154382" />
-      <entry key="D1" value="116.71434922434153" />
-      <entry key="W1" value="139.6214350035508" />
+      <entry key="MS100" value="1.6297949231899023E-12" />
+      <entry key="MS500" value="0.007624541294927712" />
+      <entry key="S2" value="0.4969102424446778" />
+      <entry key="S5" value="1.1498937267355027" />
+      <entry key="S10" value="1.5774787214557808" />
+      <entry key="S30" value="2.2219631252635277" />
+      <entry key="S60" value="2.5437970514227772" />
+      <entry key="M2" value="2.800443319164298" />
+      <entry key="M5" value="3.2703734635014103" />
+      <entry key="M10" value="4.476176598868185" />
+      <entry key="M15" value="6.231426800770184" />
+      <entry key="M30" value="11.190454094333377" />
+      <entry key="H1" value="17.66257425661133" />
+      <entry key="H2" value="29.071063328583218" />
+      <entry key="H4" value="51.89056564601407" />
+      <entry key="D1" value="120.83984042374087" />
+      <entry key="W1" value="145.29985433184882" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.6603184416183251E-84" />
-      <entry key="S5" value="3.076639111730949E-34" />
-      <entry key="S10" value="1.7540350942130406E-17" />
-      <entry key="S30" value="2.5982410337640284E-6" />
-      <entry key="S60" value="0.0016123447870620509" />
-      <entry key="M2" value="0.04132378183128568" />
-      <entry key="M5" value="0.42964662530016323" />
-      <entry key="M10" value="1.36932183126254" />
-      <entry key="M15" value="2.165400017200969" />
-      <entry key="M30" value="3.6299580195323524" />
-      <entry key="H1" value="5.391330915312714" />
-      <entry key="H2" value="8.881972439258053" />
-      <entry key="H4" value="16.578567309733206" />
-      <entry key="D1" value="41.91310350031398" />
-      <entry key="W1" value="51.20437594864561" />
+      <entry key="MS100" value="1.0000307298446673" />
+      <entry key="MS500" value="1.1251734069639168" />
+      <entry key="S2" value="1.5948096671050869" />
+      <entry key="S5" value="1.8123650062532657" />
+      <entry key="S10" value="1.9013129346976365" />
+      <entry key="S30" value="1.9659586470507735" />
+      <entry key="S60" value="1.9828319525997995" />
+      <entry key="M2" value="1.9913792550048743" />
+      <entry key="M5" value="2.000952763300835" />
+      <entry key="M10" value="2.1370024966654873" />
+      <entry key="M15" value="2.469448112439156" />
+      <entry key="M30" value="3.69165289987363" />
+      <entry key="H1" value="5.68078823032561" />
+      <entry key="H2" value="9.339058125270157" />
+      <entry key="H4" value="17.070048155705788" />
+      <entry key="D1" value="43.25196560455649" />
+      <entry key="W1" value="53.08820310603373" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8336435470937028" />
-      <entry key="MS500" value="1.6784157922612812" />
-      <entry key="S2" value="1.9142194860710928" />
-      <entry key="S5" value="1.965233860361219" />
-      <entry key="S10" value="1.982540379500647" />
-      <entry key="S30" value="1.9941678555735818" />
-      <entry key="S60" value="2.002182927846586" />
-      <entry key="M2" value="2.1943879782813545" />
-      <entry key="M5" value="4.299624887558345" />
-      <entry key="M10" value="8.563132705750885" />
-      <entry key="M15" value="11.813675980404692" />
-      <entry key="M30" value="17.33943798053033" />
-      <entry key="H1" value="23.48427518221266" />
-      <entry key="H2" value="37.25176362523614" />
-      <entry key="H4" value="67.27285181965715" />
-      <entry key="D1" value="158.62593697033853" />
-      <entry key="W1" value="190.8255472201128" />
+      <entry key="MS100" value="0.007704943006127271" />
+      <entry key="MS500" value="0.389149183497175" />
+      <entry key="S2" value="1.526655840379795" />
+      <entry key="S5" value="2.627534181019266" />
+      <entry key="S10" value="3.2851504069977793" />
+      <entry key="S30" value="4.116396569278079" />
+      <entry key="S60" value="4.489893130753204" />
+      <entry key="M2" value="4.773198105473459" />
+      <entry key="M5" value="5.263755421235721" />
+      <entry key="M10" value="6.608621957766513" />
+      <entry key="M15" value="8.696624967796158" />
+      <entry key="M30" value="14.877860809063762" />
+      <entry key="H1" value="23.339620707995486" />
+      <entry key="H2" value="38.406655497071235" />
+      <entry key="H4" value="68.95716298040813" />
+      <entry key="D1" value="164.09028723020893" />
+      <entry key="W1" value="198.387790452407" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -127,7 +134,37 @@
       <recent name="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader" />
     </key>
   </component>
-  <component name="RunManager" selected="Shell Script.start-appium-servers.sh">
+  <component name="RunManager" selected="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml">
+    <configuration name="Field_Apps_Mobile_Automation [clean]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="clean" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" value="pom.xml" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
     <configuration name="Field_Apps_Mobile_Automation [install]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
       <MavenSettings>
         <option name="myGeneralSettings" />
@@ -173,23 +210,6 @@
       <envs />
       <method v="2" />
     </configuration>
-    <configuration name="AndroidTestRunner" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="Field_Apps_Mobile_Automation" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.mobile.TestRunner.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.mobile.TestRunner" />
-      <option name="MAIN_CLASS_NAME" value="com.mobile.TestRunner.AndroidTestRunner" />
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="IOSTestRunner" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="Field_Apps_Mobile_Automation" />
       <extension name="coverage">
@@ -219,11 +239,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Shell Script.start-appium-servers.sh" />
         <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml" />
-        <item itemvalue="TestNG.IOSTestRunner" />
-        <item itemvalue="TestNG.AndroidTestRunner" />
+        <item itemvalue="Shell Script.start-appium-servers.sh" />
         <item itemvalue="Maven.Field_Apps_Mobile_Automation [install]" />
+        <item itemvalue="Maven.Field_Apps_Mobile_Automation [clean]" />
+        <item itemvalue="TestNG.IOSTestRunner" />
       </list>
     </recent_temporary>
   </component>

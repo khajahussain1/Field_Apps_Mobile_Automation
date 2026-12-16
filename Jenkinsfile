@@ -27,7 +27,7 @@ pipeline {
             }
         }
 
-        stage('Verify') {
+        stage('Verify pom.xml file') {
             steps {
                 sh '''
                 pwd
@@ -37,13 +37,24 @@ pipeline {
             }
         }
 
-        stage('Verify Files') {
+        stage('Verify Apps') {
             steps {
                 sh '''
-        echo "WORKSPACE=$WORKSPACE"
-        find "$WORKSPACE/apps" -name "*.apk"
-        find "$WORKSPACE/apps" -name "*.app"
-        '''
+                    echo "WORKSPACE=$WORKSPACE"
+
+                    find "$WORKSPACE/apps" -name "*.apk" || true
+                    find "$WORKSPACE/apps" -name "*.app" || true
+                '''
+            }
+        }
+        stage('Cleanup') {
+            steps {
+                sh '''
+                    pkill -f appium || true
+                    adb kill-server || true
+                    adb start-server
+                    sleep 5
+                '''
             }
         }
 
@@ -70,11 +81,9 @@ pipeline {
                         sh '''
                     mvn test \
                     -Dplatform=android \
-                    -Dappium.port=4723
+                    -Dappium.port=4723 \
+                    -Dcucumber.report.name=android
                 '''
-                        // cucumber buildStatus: 'UNCHANGED', customCssFiles: '', customJsFiles: '', failedFeaturesNumber: -1, failedScenariosNumber: -1, failedStepsNumber: -1, fileIncludePattern: '**/cucumber.json', pendingStepsNumber: -1, skippedStepsNumber: -1, sortingMethod: 'ALPHABETICAL', undefinedStepsNumber: -1
-                        //     sh 'mvn clean test -Dplatform=android'
-                        //     -Dappium.port=4723
                     }
                 }
 
@@ -83,10 +92,34 @@ pipeline {
                         sh '''
                     mvn test \
                     -Dplatform=ios \
-                    -Dappium.port=4724
+                    -Dappium.port=4724 \
+                    -Dcucumber.report.name=ios
                 '''
                     }
                 }
+            }
+        }
+        stage('Verify Reports') {
+            steps {
+                sh '''
+                    echo "======================"
+                    echo "CUCUMBER REPORT FILES"
+                    echo "======================"
+
+                    find . -name "cucumber.json" || true
+
+                    echo "======================"
+                    echo "ALLURE RESULTS"
+                    echo "======================"
+
+                    find . -name "allure-results" || true
+
+                    echo "======================"
+                    echo "EXTENT REPORTS"
+                    echo "======================"
+
+                    find . -name "*.html" || true
+                '''
             }
         }
     }
@@ -95,22 +128,23 @@ pipeline {
 
         always {
 
-            echo "Stopping Appium Servers..."
+            echo 'Stopping Appium Servers'
 
             sh '''
-            kill $(cat appium1.pid) || true
-            kill $(cat appium2.pid) || true
-        '''
-
-            echo "Publishing Cucumber Reports..."
+                kill $(cat appium1.pid) || true
+                kill $(cat appium2.pid) || true
+            
+            pkill -f appium || true
+            '''
+            echo 'Publishing Cucumber Reports'
 
             cucumber(
                     buildStatus: 'UNSTABLE',
-                    fileIncludePattern: '**/cucumber.json',
+                    fileIncludePattern: '**/cucumber-reports/**/*.json',
                     sortingMethod: 'ALPHABETICAL'
             )
 
-            echo "Publishing Allure Reports..."
+            echo 'Publishing Allure Reports'
 
             allure(
                     includeProperties: false,
@@ -118,15 +152,26 @@ pipeline {
                     results: [[path: 'allure-results']]
             )
 
-            echo "Archiving Reports..."
+            echo 'Publishing Extent Report'
+
+            publishHTML([
+                    allowMissing: true,
+                    alwaysLinkToLastBuild: true,
+                    keepAll: true,
+                    reportDir: 'target/ExtentReports',
+                    reportFiles: 'ExtentReport.html',
+                    reportName: 'Extent Report'
+            ])
 
             archiveArtifacts(
                     artifacts: '''
-                allure-results/**/*,
-                target/cucumber-reports/**/*,
-                target/**/*.html,
-                target/**/*.json
-            ''',
+                    appium-*.log,
+                    allure-results/**/*,
+                    target/cucumber-reports/**/*,
+                    target/ExtentReports/**/*,
+                    target/**/*.html,
+                    target/**/*.json
+                ''',
                     allowEmptyArchive: true
             )
         }

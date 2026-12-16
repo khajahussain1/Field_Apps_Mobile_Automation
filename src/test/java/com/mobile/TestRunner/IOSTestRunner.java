@@ -20,6 +20,7 @@ public class IOSTestRunner extends AbstractTestNGCucumberTests {
     @BeforeClass
     @Parameters("platform")
     public void setup(String platform) {
+        System.out.println("test runner Platform: " + platform);
         System.setProperty("platform", platform);
     }
 

@@ -22,6 +22,7 @@ public class AndroidTestRunner extends AbstractTestNGCucumberTests {
     public void setup(String platform) {
 
         System.setProperty("platform", platform);
+        System.out.println("test runner Platform: " + platform);
     }
 
 

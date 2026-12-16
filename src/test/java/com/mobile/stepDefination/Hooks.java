@@ -29,7 +29,7 @@ public class Hooks {
         //BrowserStackManager.BrowserStackIOSDriver();
 
         String platform = System.getProperty("platform");
-        System.out.println("Platform: " + platform);
+        System.out.println("hooks Platform: " + platform);
         AppiumDriverManager.InitializeDriver(platform);
 //        String platform = ppty.getProperty("PLATFORM");
 //        AppiumDriverManager.InitializeDriver(platform);
