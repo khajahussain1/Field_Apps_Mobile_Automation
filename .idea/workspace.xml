@@ -8,8 +8,9 @@
   <component name="ChangeListManager">
     <list default="true" id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/AddToCartPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/AddToCartPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/appium4723.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/appium4724.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/AddToCartSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/AddToCartSteps.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -223,10 +224,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml" />
+        <item itemvalue="Shell Script.start-appium-servers.sh" />
         <item itemvalue="TestNG.DatabaseTest_1.readFile" />
         <item itemvalue="Application.DatabaseTest" />
         <item itemvalue="TestNG.DatabaseTest_1" />
-        <item itemvalue="Shell Script.start-appium-servers.sh" />
       </list>
     </recent_temporary>
   </component>

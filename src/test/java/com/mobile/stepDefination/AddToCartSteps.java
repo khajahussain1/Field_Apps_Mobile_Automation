@@ -44,9 +44,4 @@ public class AddToCartSteps {
         addToCartPage.click_on_backtohome_button();
     }
 
-    @And("run complete code")
-    public void run_complete_code() throws InterruptedException {
-        addToCartPage.run_complete_code();
-    }
-
 }
