@@ -6,12 +6,12 @@ import java.util.Properties;
 
 
 public class AndroidConfigReader {
-private static final String CONFIG_FILE_PATH = "src/test/resources/deviceProperties/Android.properties";
+private static final String Android_CONFIG_FILE_PATH = "src/test/resources/deviceProperties/Android.properties";
 public static Properties Android_ppty;
 
 static{
     Android_ppty = new Properties();
-    try(FileInputStream fis = new FileInputStream(CONFIG_FILE_PATH)){
+    try(FileInputStream fis = new FileInputStream(Android_CONFIG_FILE_PATH)){
         Android_ppty.load(fis);
 
     } catch (IOException e) {

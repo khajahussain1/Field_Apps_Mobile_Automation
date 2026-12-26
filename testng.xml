@@ -3,6 +3,10 @@
 
 <suite name="Mobile Suite" parallel="tests" thread-count="2">
 
+   <!-- <listeners>
+        <listener class-name="com.mobile.Utilities.RetryTransformer"/>
+    </listeners>-->
+
    <test name="Android">
         <parameter name="platform" value="Android"/>
         <classes>
@@ -12,7 +16,7 @@
     </test>
 
     <test name="IOS">
-        <parameter name="platform" value="ios"/>
+        <parameter name="platform" value="Android"/>
         <classes>
             <!--<class name="com.mobile.TestRunner.AndroidTestRunner"/>-->
             <class name="com.mobile.TestRunner.IOSTestRunner"/>

@@ -18,8 +18,6 @@ public class AndroidDriverManager {
     private static AppiumDriverLocalService service;
 
     public static AndroidDriver createAndroidDriver() throws MalformedURLException {
-//        service = new AppiumServiceBuilder().withIPAddress("127.0.0.1").usingPort(4723).withTimeout(Duration.ofSeconds(30)).build();
-//        service.start();
         //AppiumServerManager.startServer(AndroidConfigReader.Android_getAppiumServerPort());
         AndroidDeviceConfig deviceConfig = AndroidDeviceManager.getInstance();
         String Android_AppType = ppty.getProperty("appType");

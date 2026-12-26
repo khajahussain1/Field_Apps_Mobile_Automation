@@ -1,4 +1,4 @@
-package com.mobile.ConfigReader;
+package com.mobile.FileReaders;
 
 import com.codoid.products.exception.FilloException;
 import com.codoid.products.fillo.Connection;

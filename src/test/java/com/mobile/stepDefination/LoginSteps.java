@@ -2,6 +2,7 @@ package com.mobile.stepDefination;
 
 import com.mobile.Pages.LoginPage;
 import io.cucumber.java.en.Given;
+import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
@@ -16,20 +17,14 @@ public class LoginSteps {
             loginPage = new LoginPage(getDriver());
         }
 
-        @When("I enter username {string}")
-        public void enterUsername(String username) throws InterruptedException {
-            loginPage.enterUsername(username);
+        @When("enter username {string} and password {string}")
+        public void enter_UserName_Password(String username, String password) throws InterruptedException {
+            loginPage.enter_UserName_Password(username, password);
         }
 
-
-        @When("I enter password {string}")
-        public void enterPassword(String password) throws InterruptedException {
-            loginPage.enterPassword(password);
-        }
-
-        @When("I submit the login form")
-        public void submitLoginForm() throws InterruptedException {
-            loginPage.submit();
+        @Then("click on submit button")
+        public void submit_LoginButton() throws InterruptedException {
+            loginPage.submit_LoginButton();
         }
 
         /*@Then("the home screen should be displayed")

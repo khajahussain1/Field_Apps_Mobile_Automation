@@ -1,69 +1,43 @@
 package com.mobile.DriverFactory;
 
 import io.appium.java_client.AppiumDriver;
-import io.appium.java_client.service.local.AppiumDriverLocalService;
-import io.appium.java_client.service.local.AppiumServiceBuilder;
-import io.cucumber.java.Scenario;
-
-import static com.mobile.ConfigReader.ConfigReader.ppty;
 
 public class AppiumDriverManager {
     private static final ThreadLocal<AppiumDriver> TLDriver = new ThreadLocal<>();
-    //private static ThreadLocal<AppiumDriverLocalService> service = new ThreadLocal<>();
-    public static Scenario scenario;
 
-//    public static void startServer(int port)
-//    {
-//        AppiumDriverLocalService localService = new AppiumServiceBuilder().usingPort(port).build();
-//        localService.start();
-//        service.set(localService);
-//    }
-//
-//    public static void stopServer()
-//    {
-//        if(service.get()!=null)
-//        {
-//            service.get().stop();
-//            service.remove();
-//        }
-//    }
-
-    public static AppiumDriver InitializeDriver(String platform) throws Exception {
-
-        String executionType = ppty.getProperty("executionType");
+    public static AppiumDriver InitializeDriver(String platform, String executionType) throws Exception {
         AppiumDriver driver = null;
-
         if(executionType.toUpperCase().equalsIgnoreCase("LOCAL")) {
 
             if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
                 //return AndroidDriverManager.createAndroidDriver();
                 driver = AndroidDriverManager.createAndroidDriver();
-                TLDriver.set(driver);
-
+                //TLDriver.set(driver);
+                setDriver(driver);
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
                 //return IOSDriverManager.CreateIOSDriver();
                 //driver = AndroidDriverManager.createAndroidDriver();
                 //driver = IOSDriverManager.CreateIOSDriver();
                 driver = IOSDriverManager.CreateIOSDriver();
-                TLDriver.set(driver);
+                //TLDriver.set(driver);
+                setDriver(driver);
             }
-
         }
         else if(executionType.toUpperCase().equalsIgnoreCase("REMOTE")) {
 
             if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
                 //return BrowserStackManager.BrowserStackAndroidDriver();
                 driver = BrowserStackManager.BrowserStackAndroidDriver();
-                TLDriver.set(driver);
-
+                //TLDriver.set(driver);
+                setDriver(driver);
             }
             else if(platform.toUpperCase().equalsIgnoreCase("IOS")) {
                 //return BrowserStackManager.BrowserStackIOSDriver();
                 driver = BrowserStackManager.BrowserStackIOSDriver();
-                TLDriver.set(driver);
+                //TLDriver.set(driver);
+                setDriver(driver);
             }
-
         }
 
         if (driver == null) {
@@ -76,7 +50,8 @@ public class AppiumDriverManager {
         System.out.println("Execution: " + executionType);
         System.out.println("Session ID: " + driver.getSessionId());
 
-        return TLDriver.get();
+//        return TLDriver.get();
+        return getDriver();
     }
 
     public static AppiumDriver getDriver() {

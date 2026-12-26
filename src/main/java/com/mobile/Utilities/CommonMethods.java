@@ -1,16 +1,20 @@
 package com.mobile.Utilities;
 
+import com.google.common.collect.ImmutableMap;
 import io.appium.java_client.AppiumBy;
+import io.appium.java_client.ios.IOSDriver;
 import io.appium.java_client.remote.SupportsContextSwitching;
 import org.openqa.selenium.*;
 import org.apache.log4j.Logger;
 import org.openqa.selenium.remote.RemoteWebElement;
 
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 
 import static com.mobile.ConfigReader.ConfigReader.ppty;
 import static com.mobile.DriverFactory.AppiumDriverManager.getDriver;
+import static io.appium.java_client.AppiumBy.iOSClassChain;
 
 
 public class CommonMethods {
@@ -25,19 +29,19 @@ public class CommonMethods {
         return srcBytes;
     }
 
-    public static void click_drop_down(WebElement element) throws InterruptedException {
+    public static void clickDropDown(WebElement element) throws InterruptedException {
         waitUtils.waitForElementClickable(element);
         element.click();
 
            }
-    public static void enter_text(WebElement element, String value ) throws InterruptedException {
+    public static void enterText(WebElement element, String value ) throws InterruptedException {
         WaitUtils.VisibilityOfElement(element);
-        //element.clear();
+        element.clear();
         element.sendKeys(value);
 
     }
 
-    public static void click_button(WebElement element) throws InterruptedException {
+    public static void clickButton(WebElement element) throws InterruptedException {
         waitUtils.waitForElementClickable(element);
         element.click();
     }
@@ -170,32 +174,44 @@ public class CommonMethods {
     }
 
     // Scroll direction: up/down/left/right
-    public static void scrollElement(WebElement element, String direction) {
-//        String platform = ppty.getProperty("PLATFORM");
+    public static void scrollElement(WebElement element, String direction) throws InterruptedException {
+        WaitUtils.standedWait(1);
         String platform = System.getProperty("platform");
-        if(platform.contains("ANDROID")) {
-            WebElement products = getDriver().findElement(AppiumBy.accessibilityId("test-PRODUCTS"));
-            js.executeScript("mobile: scrollGesture", Map.of(
-                    "elementId", ((RemoteWebElement) products).getId(),
-                    "direction", "down",
-                    "percent", 0.75));
+        if(platform.toUpperCase().equalsIgnoreCase("ANDROID")) {
+            ((JavascriptExecutor) getDriver()).executeScript(
+                    "mobile: scrollGesture", ImmutableMap.of(
+                            "elementId", ((RemoteWebElement) element).getId(),
+                            "direction", "down",
+                            "percent", 0.7));
+//            js.executeScript("mobile: scrollGesture", Map.of(
+//                    "elementId", ((RemoteWebElement) products).getId(),
+//                    "direction", "down",
+//                    "percent", 0.75));
            // getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().xpath(\""+element+"\"))"));
-        }else{
-            //getDriver().executeScript("mobile: scroll", Map.of("elementId", ((RemoteWebElement) element).getId()), "direction", direction);
+//            getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true))" +
+//                                    ".scrollIntoView(new UiSelector().description('red-tatt'))"));
+//            getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true))" +
+//                                    ".scrollIntoView(new UiSelector().descriptionContains(\"red\"))"));
+            //getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector()).scrollIntoView(new UiSelector().description('red-tatt'))"));
+        }else if(platform.toUpperCase().equalsIgnoreCase("IOS")){
+            //js.executeScript("mobile: scroll", Map.of("direction", direction));
+            //js.executeScript("mobile: scroll", Map.of("name", "assets/src/img/red-tatt.jpg"));
+            //js.executeScript("mobile: scroll", Map.of("predicateString","label== 'assets/src/img/red-tatt.jpg'"));
+            //js.executeScript("mobile: scroll", Map.of("elementId", "name='assets/src/img/red-tatt.jpg'", "direction", direction));
+//            WebElement finish = getDriver().findElement(AppiumBy.iOSClassChain(
+//                            "**/XCUIElementTypeImage[`name == \"assets/src/img/red-tatt.jpg\"`]"));
+            element.click();
         }
     }
 
-
-
      //ios Scroll
-    public static void scrollPage(String direction) {
-//        String platform = ppty.getProperty("PLATFORM");
+    public static void scrollPage(String direction) throws InterruptedException {
         String platform = System.getProperty("platform");
-        if (platform.contains("IOS")) {
-            getDriver().executeScript("mobile: scroll", Map.of("direction", direction));
-
-        }else{
-            //getDriver().findElement(AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector()).scrollIntoView(new UiSelector().text(\""+FINISH+"\"))"));
+        WaitUtils.standedWait(1);
+       // String platform = System.getProperty("platform");
+        if (platform.toUpperCase().equalsIgnoreCase("IOS")) {
+            js.executeScript("mobile: scroll", Map.of("direction", direction));
+            //js.executeScript("mobile: scroll", Map.of("predicateString", "name == 'test-PRODUCTS'"));
         }
     }
 

@@ -6,12 +6,12 @@ import java.util.Properties;
 
 
 public class IOSConfigReader {
-private static final String CONFIG_FILE_PATH = "src/test/resources/deviceProperties/IOS.properties";
+private static final String IOS_CONFIG_FILE_PATH = "src/test/resources/deviceProperties/IOS.properties";
 public static Properties IOS_ppty;
 
 static{
     IOS_ppty = new Properties();
-    try(FileInputStream fis = new FileInputStream(CONFIG_FILE_PATH)){
+    try(FileInputStream fis = new FileInputStream(IOS_CONFIG_FILE_PATH)){
         IOS_ppty.load(fis);
 
     } catch (IOException e) {

@@ -1,4 +1,4 @@
-package com.mobile.ConfigReader;
+package com.mobile.FileReaders;
 
 
 import org.openqa.selenium.By;

@@ -6,7 +6,8 @@ framework: cucumber-testng
 projectName: IOS Automation
 buildName: IOS Regression
 
-browserstackLocal: true
+browserstackLocal: false
+browserstackAutomation: true
 
 debug: true
 networkLogs: true

@@ -1,21 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
   <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6bc916cf-9dd1-46d3-b36e-aedf1fad23f6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mobile/FileReaders/DatabaseTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mobile/FileReaders/DatabaseTest_1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mobile/FileReaders/ExcelUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/AddToCartPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/RetryAnalyzer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/RetryTransformer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/AddToCartSteps.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Jenkinsfile" beforeDir="false" afterPath="$PROJECT_DIR$/Jenkinsfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Jenkinsfile-1" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/logs/application.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/logs/browserstack-plugin.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scripts/start-appium-servers.sh" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/start-appium-servers.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/browserstack-android.yml" beforeDir="false" afterPath="$PROJECT_DIR$/browserstack-android.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/browserstack-ios.yml" beforeDir="false" afterPath="$PROJECT_DIR$/browserstack-ios.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/AndroidConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/AndroidConfigReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/DataBaseReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/FileReaders/DataBaseReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/FilloReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/FileReaders/FilloReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/IOSConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/IOSConfigReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader/JsonReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/FileReaders/JsonReader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AndroidDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AndroidDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/AppiumDriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/BrowserStackManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/DriverFactory/BrowserStackManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Pages/LoginPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommonMethods.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/CommonMethods.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/MyTestListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/MyTestListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/WaitUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mobile/Utilities/WaitUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/log4j.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/log4j.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/AndroidTestRunner.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/IOSTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/TestRunner/IOSTestRunner.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/Hooks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/extent.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/extent.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/LoginSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/mobile/stepDefination/LoginSteps.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/deviceProperties/Android.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/deviceProperties/IOS.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/deviceProperties/IOS.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/Login.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/Login.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,166 +58,130 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6297949231899023E-12" />
-      <entry key="MS500" value="0.007624541294927712" />
-      <entry key="S2" value="0.4969102424446778" />
-      <entry key="S5" value="1.1498937267355027" />
-      <entry key="S10" value="1.5774787214557808" />
-      <entry key="S30" value="2.2219631252635277" />
-      <entry key="S60" value="2.5437970514227772" />
-      <entry key="M2" value="2.800443319164298" />
-      <entry key="M5" value="3.2703734635014103" />
-      <entry key="M10" value="4.476176598868185" />
-      <entry key="M15" value="6.231426800770184" />
-      <entry key="M30" value="11.190454094333377" />
-      <entry key="H1" value="17.66257425661133" />
-      <entry key="H2" value="29.071063328583218" />
-      <entry key="H4" value="51.89056564601407" />
-      <entry key="D1" value="120.83984042374087" />
-      <entry key="W1" value="145.29985433184882" />
+      <entry key="MS100" value="1.0000000533476514" />
+      <entry key="MS500" value="1.0351093719697388" />
+      <entry key="S2" value="1.4328682827598291" />
+      <entry key="S5" value="1.7153890791522781" />
+      <entry key="S10" value="1.8458067622999228" />
+      <entry key="S30" value="1.9457079741945327" />
+      <entry key="S60" value="1.972475179469412" />
+      <entry key="M2" value="1.9861638940442816" />
+      <entry key="M5" value="2.015629265398239" />
+      <entry key="M10" value="2.246850471295906" />
+      <entry key="M15" value="2.690024091779431" />
+      <entry key="M30" value="4.605890736393821" />
+      <entry key="H1" value="9.735790700702708" />
+      <entry key="H2" value="22.53784171207908" />
+      <entry key="H4" value="51.03659442702867" />
+      <entry key="D1" value="209.604597562876" />
+      <entry key="W1" value="305.5994132947496" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000307298446673" />
-      <entry key="MS500" value="1.1251734069639168" />
-      <entry key="S2" value="1.5948096671050869" />
-      <entry key="S5" value="1.8123650062532657" />
-      <entry key="S10" value="1.9013129346976365" />
-      <entry key="S30" value="1.9659586470507735" />
-      <entry key="S60" value="1.9828319525997995" />
-      <entry key="M2" value="1.9913792550048743" />
-      <entry key="M5" value="2.000952763300835" />
-      <entry key="M10" value="2.1370024966654873" />
-      <entry key="M15" value="2.469448112439156" />
-      <entry key="M30" value="3.69165289987363" />
-      <entry key="H1" value="5.68078823032561" />
-      <entry key="H2" value="9.339058125270157" />
-      <entry key="H4" value="17.070048155705788" />
-      <entry key="D1" value="43.25196560455649" />
-      <entry key="W1" value="53.08820310603373" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.598219641485804E-251" />
+      <entry key="S2" value="5.284503819971317E-63" />
+      <entry key="S5" value="2.3469733117230917E-25" />
+      <entry key="S10" value="8.374735356929002E-13" />
+      <entry key="S30" value="1.95982035701296E-4" />
+      <entry key="S60" value="0.024246284300603216" />
+      <entry key="M2" value="0.2696977545128656" />
+      <entry key="M5" value="1.1445171592511247" />
+      <entry key="M10" value="1.853549165207598" />
+      <entry key="M15" value="2.1864929733010494" />
+      <entry key="M30" value="2.7885797323903705" />
+      <entry key="H1" value="4.068204823935309" />
+      <entry key="H2" value="6.37373544801878" />
+      <entry key="H4" value="10.202042376730207" />
+      <entry key="D1" value="43.49387758339561" />
+      <entry key="W1" value="69.80117993387061" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007704943006127271" />
-      <entry key="MS500" value="0.389149183497175" />
-      <entry key="S2" value="1.526655840379795" />
-      <entry key="S5" value="2.627534181019266" />
-      <entry key="S10" value="3.2851504069977793" />
-      <entry key="S30" value="4.116396569278079" />
-      <entry key="S60" value="4.489893130753204" />
-      <entry key="M2" value="4.773198105473459" />
-      <entry key="M5" value="5.263755421235721" />
-      <entry key="M10" value="6.608621957766513" />
-      <entry key="M15" value="8.696624967796158" />
-      <entry key="M30" value="14.877860809063762" />
-      <entry key="H1" value="23.339620707995486" />
-      <entry key="H2" value="38.406655497071235" />
-      <entry key="H4" value="68.95716298040813" />
-      <entry key="D1" value="164.09028723020893" />
-      <entry key="W1" value="198.387790452407" />
+      <entry key="MS100" value="1.3395204924404506E-6" />
+      <entry key="MS500" value="0.07755044861165895" />
+      <entry key="S2" value="0.8298651451733916" />
+      <entry key="S5" value="1.398011276800498" />
+      <entry key="S10" value="1.670373348999929" />
+      <entry key="S30" value="1.883216797620415" />
+      <entry key="S60" value="1.9645436267186833" />
+      <entry key="M2" value="2.2382172818421404" />
+      <entry key="M5" value="3.1509899667775327" />
+      <entry key="M10" value="4.0947173257012155" />
+      <entry key="M15" value="4.871953818187944" />
+      <entry key="M30" value="7.390503021170606" />
+      <entry key="H1" value="13.800083075536879" />
+      <entry key="H2" value="28.90791844319937" />
+      <entry key="H4" value="61.2353185207986" />
+      <entry key="D1" value="253.09637411491062" />
+      <entry key="W1" value="375.4001402635849" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8,
   &quot;fromUser&quot;: false
 }</component>
+  <component name="ProjectCucumberState">
+    <option name="stepScopeBalloonShown" value="true" />
+  </component>
   <component name="ProjectId" id="3MvGWnH3wlDemaRmJcYfcWrBVJF" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;BROWSERSTACK_PLUGIN_ENABLED&quot;: &quot;true&quot;,
-    &quot;Maven.Field_Apps_Mobile_Automation [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.Field_Apps_Mobile_Automation [install].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.Field_Apps_Mobile_Automation [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Shell Script.start-appium-servers.sh.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.AndroidTestRunner.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.IOSTestRunner.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.DatabaseTest.executor": "Run",
+    "Application.DatabaseTest_1.executor": "Run",
+    "BROWSERSTACK_PLUGIN_ENABLED": "true",
+    "Maven.Field_Apps_Mobile_Automation [clean].executor": "Run",
+    "Maven.Field_Apps_Mobile_Automation [install].executor": "Run",
+    "Maven.Field_Apps_Mobile_Automation [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Shell Script.start-appium-servers.sh.executor": "Run",
+    "TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/TestngXML/testng.xml.executor": "Run",
+    "TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml.executor": "Run",
+    "TestNG.AndroidTestRunner.executor": "Run",
+    "TestNG.DatabaseTest_1.executor": "Run",
+    "TestNG.DatabaseTest_1.readFile.executor": "Run",
+    "TestNG.IOSTestRunner.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/src/test/resources/features",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/test/resources/features" />
       <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/src/test/resources/testData" />
       <recent name="$PROJECT_DIR$/src/test/resources" />
       <recent name="$PROJECT_DIR$/src/main/java/com/mobile/ConfigReader" />
     </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.mobile.Utilities" />
+    </key>
   </component>
   <component name="RunManager" selected="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml">
-    <configuration name="Field_Apps_Mobile_Automation [clean]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
-      <MavenSettings>
-        <option name="myGeneralSettings" />
-        <option name="myRunnerSettings" />
-        <option name="myRunnerParameters">
-          <MavenRunnerParameters>
-            <option name="cmdOptions" />
-            <option name="profiles">
-              <set />
-            </option>
-            <option name="goals">
-              <list>
-                <option value="clean" />
-              </list>
-            </option>
-            <option name="multimoduleDir" />
-            <option name="pomFileName" value="pom.xml" />
-            <option name="profilesMap">
-              <map />
-            </option>
-            <option name="projectsCmdOptionValues">
-              <list />
-            </option>
-            <option name="resolveToWorkspace" value="false" />
-            <option name="workingDirPath" value="$PROJECT_DIR$" />
-          </MavenRunnerParameters>
-        </option>
-      </MavenSettings>
-      <method v="2" />
-    </configuration>
-    <configuration name="Field_Apps_Mobile_Automation [install]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
-      <MavenSettings>
-        <option name="myGeneralSettings" />
-        <option name="myRunnerSettings" />
-        <option name="myRunnerParameters">
-          <MavenRunnerParameters>
-            <option name="cmdOptions" />
-            <option name="profiles">
-              <set />
-            </option>
-            <option name="goals">
-              <list>
-                <option value="install" />
-              </list>
-            </option>
-            <option name="multimoduleDir" />
-            <option name="pomFileName" value="pom.xml" />
-            <option name="profilesMap">
-              <map />
-            </option>
-            <option name="projectsCmdOptionValues">
-              <list />
-            </option>
-            <option name="resolveToWorkspace" value="false" />
-            <option name="workingDirPath" value="$PROJECT_DIR$" />
-          </MavenRunnerParameters>
-        </option>
-      </MavenSettings>
-      <method v="2" />
+    <configuration name="DatabaseTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.mobile.FileReaders.DatabaseTest" />
+      <module name="Field_Apps_Mobile_Automation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.mobile.FileReaders.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
     <configuration name="start-appium-servers.sh" type="ShConfigurationType" temporary="true">
       <option name="SCRIPT_TEXT" value="" />
@@ -210,17 +198,35 @@
       <envs />
       <method v="2" />
     </configuration>
-    <configuration name="IOSTestRunner" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="DatabaseTest_1" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="Field_Apps_Mobile_Automation" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.mobile.TestRunner.*" />
+          <option name="PATTERN" value="com.mobile.FileReaders.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.mobile.TestRunner" />
-      <option name="MAIN_CLASS_NAME" value="com.mobile.TestRunner.IOSTestRunner" />
+      <option name="PACKAGE_NAME" value="com.mobile.FileReaders" />
+      <option name="MAIN_CLASS_NAME" value="com.mobile.FileReaders.DatabaseTest_1" />
       <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DatabaseTest_1.readFile" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="Field_Apps_Mobile_Automation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.mobile.FileReaders.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.mobile.FileReaders" />
+      <option name="MAIN_CLASS_NAME" value="com.mobile.FileReaders.DatabaseTest_1" />
+      <option name="METHOD_NAME" value="readFile" />
+      <option name="TEST_OBJECT" value="METHOD" />
       <properties />
       <listeners />
       <method v="2">
@@ -237,20 +243,27 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="Application.DatabaseTest" />
+      <item itemvalue="Shell Script.start-appium-servers.sh" />
+      <item itemvalue="TestNG.DatabaseTest_1" />
+      <item itemvalue="TestNG.DatabaseTest_1.readFile" />
+      <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml" />
+    </list>
     <recent_temporary>
       <list>
         <item itemvalue="TestNG./Users/poolakhajahussain/Documents/SeleniumJava-Automation/Field_Apps_Mobile_Automation/testng.xml" />
+        <item itemvalue="TestNG.DatabaseTest_1.readFile" />
+        <item itemvalue="Application.DatabaseTest" />
+        <item itemvalue="TestNG.DatabaseTest_1" />
         <item itemvalue="Shell Script.start-appium-servers.sh" />
-        <item itemvalue="Maven.Field_Apps_Mobile_Automation [install]" />
-        <item itemvalue="Maven.Field_Apps_Mobile_Automation [clean]" />
-        <item itemvalue="TestNG.IOSTestRunner" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
       </set>
     </attachedChunks>
   </component>
@@ -266,5 +279,19 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="file-handler:ansi-highlighter" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

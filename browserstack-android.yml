@@ -6,7 +6,8 @@ framework: cucumber-testng
 projectName: Android Automation
 buildName: Android Regression
 
-browserstackLocal: true
+browserstackLocal: false
+browserstackAutomation: true
 
 debug: true
 networkLogs: true

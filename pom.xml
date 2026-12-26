@@ -9,7 +9,6 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <!--<webdrivermanager.version>5.2.1</webdrivermanager.version>-->
         <testng.version>7.12.0</testng.version>
         <selenium.version>4.42.0</selenium.version>
         <appium.version>10.1.1</appium.version>
@@ -47,9 +46,10 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.2</version>
                 <configuration>
-                    <!--<includes>-->
-                        <!--<include>**/*Runner.java</include>
-                    </includes><argLine>-javaagent:"${com.browserstack:browserstack-java-sdk:jar}"</argLine>-->
+                    <includes>
+                        <include>**/*Runner.java</include>
+                    </includes>
+                    <!--<argLine>-javaagent:"${com.browserstack:browserstack-java-sdk:jar}"</argLine>-->
                     <systemPropertyVariables>
                         <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
                     </systemPropertyVariables>
@@ -91,6 +91,11 @@
 
     <dependencies>
         <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>6.0.1</version>
+        </dependency>
+        <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
             <version>2.19.2</version>
@@ -110,6 +115,11 @@
             <groupId>commons-io</groupId>
             <artifactId>commons-io</artifactId>
             <version>2.18.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.oracle.database.jdbc</groupId>
+            <artifactId>ojdbc11</artifactId>
+            <version>23.26.4.0.0</version>
         </dependency>
         <dependency>
             <groupId>org.apache.poi</groupId>
@@ -210,7 +220,5 @@
             <artifactId>json-simple</artifactId>
             <version>1.1.1</version>
         </dependency>
-
     </dependencies>
-
 </project>

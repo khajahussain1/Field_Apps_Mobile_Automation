@@ -16,7 +16,6 @@ public class WaitUtils{
     }
 
     public static void standedWait(int timeout) throws InterruptedException {
-
         Thread.sleep(1000*timeout);
     }
 
@@ -25,7 +24,7 @@ public class WaitUtils{
 //    }
 
     public static void waitForElementClickable(WebElement element) throws InterruptedException {
-        //wait = new WebDriverWait(getDriver(), Duration.ofSeconds(100));
+        wait = new WebDriverWait(getDriver(), Duration.ofSeconds(100));
          wait.until(ExpectedConditions.elementToBeClickable(element));
     }
 
