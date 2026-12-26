@@ -49,7 +49,6 @@ public class AddToCartPage {
     @iOSXCUITFindBy(iOSClassChain = "**/XCUIElementTypeOther[`name == \"test-ADD TO CART\"`]")
     private WebElement ADD_TO_CART;
 
-
     @AndroidFindBy(xpath = "//android.view.ViewGroup[@content-desc=\"test-Cart\"]/android.view.ViewGroup/android.widget.ImageView")
     //@iOSXCUITFindBy(xpath = "(//XCUIElementTypeOther[@name=\"1\"])[3]")
     @iOSXCUITFindBy(iOSClassChain = "**/XCUIElementTypeOther[`name == \"1\"`][3]")
@@ -105,7 +104,7 @@ public class AddToCartPage {
          String platform = System.getProperty("platform");
         if(platform.toUpperCase().equalsIgnoreCase("IOS")){
             CommonMethods.clickButton(test_Cart);
-            CommonMethods.clickButton(test_Cart1);
+            //CommonMethods.clickButton(test_Cart1);
         }
         CommonMethods.clickButton(test_CHECKOUT);
     }
