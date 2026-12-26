@@ -20,7 +20,7 @@ Feature: login to the app
     Then click on submit button
     When select the product
     Then click on checkout button
-    And enter firstname "Khaja" and lastname "Hussain" and zipcode "518196"
+    And enter firstname "Shaik" and lastname "Munthaj" and zipcode "518599"
     And click on continue button
     And click on finish button
     And click on backtohome button
