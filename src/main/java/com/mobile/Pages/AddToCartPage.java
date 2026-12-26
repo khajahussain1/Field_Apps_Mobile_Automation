@@ -43,8 +43,8 @@ public class AddToCartPage {
     @iOSXCUITFindBy(xpath = "//XCUIElementTypeImage[@name='assets/src/img/red-tatt.jpg']")
     private WebElement redOnesieImage1;
 
-    @AndroidFindBy(xpath = "//android.widget.TextView[@text='ADD TO CART']")
-    //@AndroidFindBy(accessibility = "test-ADD TO CART")
+    //@AndroidFindBy(xpath = "//android.widget.TextView[@text='ADD TO CART']")
+    @AndroidFindBy(accessibility = "test-ADD TO CART")
     //@iOSXCUITFindBy(accessibility = "test-ADD TO CART")
     @iOSXCUITFindBy(iOSClassChain = "**/XCUIElementTypeOther[`name == \"test-ADD TO CART\"`]")
     private WebElement ADD_TO_CART;
@@ -96,6 +96,10 @@ public class AddToCartPage {
 
     public void select_Product() throws InterruptedException {
         CommonMethods.scrollElement(redTatImage, "down");
+        String platform = System.getProperty("platform");
+        if(platform.toUpperCase().equalsIgnoreCase("ANDROID")){
+            CommonMethods.clickButton(redTatImage);
+        }
         CommonMethods.scrollElement(ADD_TO_CART, "down");
     }
 

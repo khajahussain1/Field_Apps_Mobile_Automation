@@ -1,0 +1,20 @@
+[38;5;112m[Appium][0m Appium encountered 2 warnings while validating drivers found in manifest /Users/poolakhajahussain/.appium/node_modules/.cache/appium/extensions.yaml
+[38;5;112m[Appium][0m Driver "uiautomator2" has 1 potential problem: 
+[38;5;112m[Appium][0m   - Driver "uiautomator2" (package `appium-uiautomator2-driver`) may be incompatible with the current version of Appium (v4.1.0) due to its peer dependency on Appium ^3.0.0-rc.2. Please install a compatible version of the driver.
+[38;5;112m[Appium][0m Driver "xcuitest" has 1 potential problem: 
+[38;5;112m[Appium][0m   - Driver "xcuitest" (package `appium-xcuitest-driver`) may be incompatible with the current version of Appium (v4.1.0) due to its peer dependency on Appium ^3.0.0-rc.2. Please install a compatible version of the driver.
+[38;5;112m[Appium][0m Appium encountered 1 warning while validating plugins found in manifest /Users/poolakhajahussain/.appium/node_modules/.cache/appium/extensions.yaml
+[38;5;112m[Appium][0m Plugin "device-farm" has 1 potential problem: 
+[38;5;112m[Appium][0m   - Plugin "device-farm" (package `appium-device-farm`) may be incompatible with the current version of Appium (v4.1.0) due to its peer dependency on Appium ^3.0.0. Please install a compatible version of the plugin.
+[38;5;112m[Appium][0m Welcome to Appium v4.1.0 (REV 3e47189a707c739ee1278a28a3b845f5834574e6)
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { address: [32m'127.0.0.1'[39m, port: [33m4724[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Attempting to load driver xcuitest...
+[38;5;86m[HTTP][0m Appium REST http interface listener started on http://127.0.0.1:4724
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@8.7.3 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m   - xcuitest@12.22.8 (automationName 'XCUITest')
+[38;5;112m[Appium][0m Available plugins:
+[38;5;112m[Appium][0m   - device-farm@12.0.2
+[38;5;112m[Appium][0m No plugins activated. Use the --use-plugins flag with names of plugins to activate
